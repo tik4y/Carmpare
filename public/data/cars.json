@@ -1,0 +1,112 @@
+{
+  "cars": [
+    {
+      "id": "toyota-camry-2025-xse",
+      "slug": "toyota-camry-xse",
+      "make": "Toyota",
+      "model": "Camry",
+      "year": 2025,
+      "trim": "XSE",
+      "category": "sedan",
+      "image": "/data/images/toyota-camry-2025.webp",
+      "performance": {
+        "horsepower": 203,
+        "torque_lbft": 184,
+        "cylinders": 4,
+        "displacement_l": 2.5,
+        "turbo": false,
+        "supercharger": false,
+        "zero_to_60_s": null
+      },
+      "efficiency": {
+        "city_mpg": 28,
+        "highway_mpg": 37,
+        "combined_mpg": 32,
+        "co2_g_mi": 280,
+        "annual_fuel_cost": 950,
+        "fuel_type": "regular",
+        "ev_range_mi": null,
+        "mpge": null
+      },
+      "dimensions": {
+        "length_in": null,
+        "width_in": null,
+        "height_in": null,
+        "wheelbase_in": null,
+        "curb_weight_lbs": 3340,
+        "gvwr_lbs": 4500,
+        "cargo_cuft": null,
+        "seating": 5,
+        "doors": 4
+      },
+      "drivetrain": {
+        "drive_type": "FWD",
+        "transmission": "Automatic 8-spd",
+        "start_stop": true
+      },
+      "safety": {
+        "front_airbags": true,
+        "side_airbags": true,
+        "knee_airbags": true,
+        "abs": true,
+        "tpms": true,
+        "stability_control": true
+      },
+      "vehicle_class": "Midsize Cars"
+    },
+    {
+      "id": "honda-accord-2025-touring",
+      "slug": "honda-accord-touring",
+      "make": "Honda",
+      "model": "Accord",
+      "year": 2025,
+      "trim": "Touring",
+      "category": "sedan",
+      "image": "/data/images/honda-accord-2025.webp",
+      "performance": {
+        "horsepower": 192,
+        "torque_lbft": 192,
+        "cylinders": 4,
+        "displacement_l": 1.5,
+        "turbo": true,
+        "supercharger": false,
+        "zero_to_60_s": null
+      },
+      "efficiency": {
+        "city_mpg": 29,
+        "highway_mpg": 38,
+        "combined_mpg": 33,
+        "co2_g_mi": 270,
+        "annual_fuel_cost": 900,
+        "fuel_type": "regular",
+        "ev_range_mi": null,
+        "mpge": null
+      },
+      "dimensions": {
+        "length_in": null,
+        "width_in": null,
+        "height_in": null,
+        "wheelbase_in": null,
+        "curb_weight_lbs": 3235,
+        "gvwr_lbs": 4400,
+        "cargo_cuft": null,
+        "seating": 5,
+        "doors": 4
+      },
+      "drivetrain": {
+        "drive_type": "FWD",
+        "transmission": "CVT",
+        "start_stop": true
+      },
+      "safety": {
+        "front_airbags": true,
+        "side_airbags": true,
+        "knee_airbags": true,
+        "abs": true,
+        "tpms": true,
+        "stability_control": true
+      },
+      "vehicle_class": "Midsize Cars"
+    }
+  ]
+}
