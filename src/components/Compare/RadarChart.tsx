@@ -71,7 +71,7 @@ export default function RadarChart({ carA, carB }: { carA: Car; carB: Car }) {
                 cy={center}
                 r={r}
                 fill="none"
-                stroke="#334155"
+                stroke="#DEE2E6"
                 strokeWidth="1"
               />
             )
@@ -86,15 +86,15 @@ export default function RadarChart({ carA, carB }: { carA: Car; carB: Car }) {
             const labelY = center + (radius + 25) * Math.sin(angle)
             return (
               <g key={axis.label}>
-                <line x1={center} y1={center} x2={x} y2={y} stroke="#334155" strokeWidth="1" />
+                <line x1={center} y1={center} x2={x} y2={y} stroke="#DEE2E6" strokeWidth="1" />
                 <text
                   x={labelX}
                   y={labelY}
                   textAnchor="middle"
                   dominantBaseline="middle"
-                  fill="#94A3B8"
+                  fill="#495057"
                   fontSize="11"
-                  fontFamily="Inter, sans-serif"
+                  fontFamily="system-ui, -apple-system, sans-serif"
                 >
                   {axis.label}
                 </text>
@@ -103,16 +103,16 @@ export default function RadarChart({ carA, carB }: { carA: Car; carB: Car }) {
           })}
 
           {/* Car A polygon */}
-          <path d={polygonPath(pointsA)} fill="#3B82F6" fillOpacity={0.2} stroke="#3B82F6" strokeWidth="2" />
+          <path d={polygonPath(pointsA)} fill="#206BC4" fillOpacity={0.15} stroke="#206BC4" strokeWidth="2" />
           {/* Car B polygon */}
-          <path d={polygonPath(pointsB)} fill="#8B5CF6" fillOpacity={0.2} stroke="#8B5CF6" strokeWidth="2" />
+          <path d={polygonPath(pointsB)} fill="#AE3EC9" fillOpacity={0.15} stroke="#AE3EC9" strokeWidth="2" />
 
           {/* Points */}
           {pointsA.map((p, i) => (
-            <circle key={`a-${i}`} cx={p.x} cy={p.y} r="4" fill="#3B82F6" />
+            <circle key={`a-${i}`} cx={p.x} cy={p.y} r="4" fill="#206BC4" />
           ))}
           {pointsB.map((p, i) => (
-            <circle key={`b-${i}`} cx={p.x} cy={p.y} r="4" fill="#8B5CF6" />
+            <circle key={`b-${i}`} cx={p.x} cy={p.y} r="4" fill="#AE3EC9" />
           ))}
         </svg>
       </div>

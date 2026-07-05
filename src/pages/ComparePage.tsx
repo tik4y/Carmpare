@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { useParams, Link, useNavigate } from 'react-router-dom'
 import { useCarData } from '../hooks/useCarData'
 import { useComparison } from '../hooks/useComparison'
@@ -9,6 +10,47 @@ import RadarChart from '../components/Compare/RadarChart'
 import Skeleton from '../components/ui/Skeleton'
 import { Search, X } from 'lucide-react'
 import { SPEC_GROUPS } from '../data/comparison'
+import { getSpecValue, getBooleanValue } from '../utils/comparison'
+import type { Car } from '../types/car'
+
+type Tab = 'overview' | 'prices' | 'comments'
+
+function countFacts(carA: Car, carB: Car): number {
+  let count = 0
+  for (const group of SPEC_GROUPS) {
+    for (const field of group.fields) {
+      const isBoolean =
+        field.key.startsWith('safety.') ||
+        field.key === 'performance.turbo' ||
+        field.key === 'performance.supercharger' ||
+        field.key === 'drivetrain.start_stop'
+      const isString =
+        field.key.includes('fuel_type') ||
+        field.key.includes('drive_type') ||
+        field.key.includes('transmission')
+
+      if (isBoolean) {
+        const a = getBooleanValue(carA, field.key)
+        const b = getBooleanValue(carB, field.key)
+        if (a !== null || b !== null) count++
+      } else if (isString) {
+        const parts = field.key.split('.')
+        let va: unknown = carA
+        let vb: unknown = carB
+        for (const p of parts) {
+          va = (va as Record<string, unknown>)?.[p]
+          vb = (vb as Record<string, unknown>)?.[p]
+        }
+        if (typeof va === 'string' || typeof vb === 'string') count++
+      } else {
+        const a = getSpecValue(carA, field.key)
+        const b = getSpecValue(carB, field.key)
+        if (a !== null || b !== null) count++
+      }
+    }
+  }
+  return count
+}
 
 export default function ComparePage() {
   const { slugs } = useParams<{ slugs: string }>()
@@ -18,6 +60,7 @@ export default function ComparePage() {
   const [slugA, slugB] = (slugs || '').split('-vs-')
   const { carA, carB, tldr } = useComparison(slugA || '', slugB || '', cars)
   const { query, setQuery, results } = useSearch(cars)
+  const [activeTab, setActiveTab] = useState<Tab>('overview')
 
   if (loading) {
     return (
@@ -177,21 +220,62 @@ export default function ComparePage() {
     )
   }
 
+  const factCount = countFacts(carA, carB)
+  const carAFullName = `${carA.make} ${carA.model}`
+  const carBFullName = `${carB.make} ${carB.model}`
+
   return (
     <div className="max-w-5xl mx-auto px-4 md:px-6 py-8 md:py-12 animate-fade-in">
       <CompareHero carA={carA} carB={carB} tldr={tldr} />
 
-      <div className="mt-8 space-y-6">
-        <TldrSection tldr={tldr} carAName={`${carA.make} ${carA.model}`} carBName={`${carB.make} ${carB.model}`} />
-
-        {SPEC_GROUPS.map((group) => (
-          <SpecSection key={group.title} group={group} carA={carA} carB={carB} />
-        ))}
-
-        <div className="mt-6">
-          <RadarChart carA={carA} carB={carB} />
+      {/* Fact count + tab navigation */}
+      <div className="mt-8">
+        <p className="text-sm text-text-muted text-center mb-4">
+          {factCount} facts in comparison {carAFullName} vs {carBFullName}
+        </p>
+        <div className="flex justify-center border-b border-border">
+          {(['overview', 'prices', 'comments'] as Tab[]).map((tab) => (
+            <button
+              key={tab}
+              onClick={() => setActiveTab(tab)}
+              className={`px-6 py-3 text-sm font-semibold uppercase tracking-wider transition-colors border-b-2 -mb-px ${
+                activeTab === tab
+                  ? 'border-primary text-primary'
+                  : 'border-transparent text-text-muted hover:text-text-secondary'
+              }`}
+            >
+              {tab}
+            </button>
+          ))}
         </div>
       </div>
+
+      {/* Tab content */}
+      {activeTab === 'overview' && (
+        <div className="mt-6 space-y-6">
+          <TldrSection tldr={tldr} carAName={carAFullName} carBName={carBFullName} />
+
+          {SPEC_GROUPS.map((group) => (
+            <SpecSection key={group.title} group={group} carA={carA} carB={carB} />
+          ))}
+
+          <div className="mt-6">
+            <RadarChart carA={carA} carB={carB} />
+          </div>
+        </div>
+      )}
+
+      {activeTab === 'prices' && (
+        <div className="mt-6 text-center py-20 text-text-muted">
+          <p className="text-lg">Pricing information coming soon.</p>
+        </div>
+      )}
+
+      {activeTab === 'comments' && (
+        <div className="mt-6 text-center py-20 text-text-muted">
+          <p className="text-lg">Comments coming soon.</p>
+        </div>
+      )}
     </div>
   )
 }

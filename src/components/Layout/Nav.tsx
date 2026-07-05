@@ -3,7 +3,7 @@ import { Search } from 'lucide-react'
 
 export default function Nav() {
   return (
-    <nav className="sticky top-0 z-50 bg-bg/80 backdrop-blur border-b border-border">
+    <nav className="sticky top-0 z-50 bg-white border-b border-border">
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <Link to="/" className="text-xl font-bold text-primary tracking-tight">
           Carmpare

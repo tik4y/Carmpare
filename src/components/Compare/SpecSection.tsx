@@ -10,8 +10,14 @@ interface SpecSectionProps {
   carB: Car
 }
 
+const INITIAL_VISIBLE = 5
+
 export default function SpecSection({ group, carA, carB }: SpecSectionProps) {
   const [open, setOpen] = useState(true)
+  const [showAll, setShowAll] = useState(false)
+
+  const hasMore = group.fields.length > INITIAL_VISIBLE
+  const visibleFields = showAll ? group.fields : group.fields.slice(0, INITIAL_VISIBLE)
 
   return (
     <div className="rounded-xl bg-surface border border-border overflow-hidden">
@@ -25,9 +31,17 @@ export default function SpecSection({ group, carA, carB }: SpecSectionProps) {
       </button>
       {open && (
         <div className="px-6 pb-4">
-          {group.fields.map((field) => (
+          {visibleFields.map((field) => (
             <SpecRow key={field.key} field={field} carA={carA} carB={carB} />
           ))}
+          {hasMore && (
+            <button
+              onClick={() => setShowAll(!showAll)}
+              className="mt-3 text-sm font-medium text-primary hover:underline"
+            >
+              {showAll ? 'Show less' : `Show more (${group.fields.length - INITIAL_VISIBLE} more)`}
+            </button>
+          )}
         </div>
       )}
     </div>

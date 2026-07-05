@@ -1,5 +1,6 @@
 import type { Car, SpecField } from '../../types/car'
 import { getSpecValue, getBooleanValue, getBarWidth, compareNumeric } from '../../utils/comparison'
+import { SPEC_DESCRIPTIONS } from '../../data/comparison'
 
 interface SpecRowProps {
   field: SpecField
@@ -11,6 +12,15 @@ function formatNumeric(value: number | null, unit: string): string {
   if (value === null) return '—'
   if (unit) return `${value} ${unit}`
   return String(value)
+}
+
+function getStringValue(car: Car, key: string): string | null {
+  const parts = key.split('.')
+  let value: unknown = car
+  for (const p of parts) {
+    value = (value as Record<string, unknown>)?.[p]
+  }
+  return typeof value === 'string' ? value : null
 }
 
 export default function SpecRow({ field, carA, carB }: SpecRowProps) {
@@ -25,49 +35,73 @@ export default function SpecRow({ field, carA, carB }: SpecRowProps) {
     field.key.includes('drive_type') ||
     field.key.includes('transmission')
 
+  const description = SPEC_DESCRIPTIONS[field.key] || null
+
+  // Boolean row
   if (isBoolean) {
     const valA = getBooleanValue(carA, field.key)
     const valB = getBooleanValue(carB, field.key)
     if (valA === null && valB === null) return null
 
     return (
-      <div className="flex items-center py-3 border-b border-border last:border-b-0">
-        <span className="w-40 flex-shrink-0 text-sm text-text-secondary">{field.label}</span>
-        <div className="flex-1 flex">
-          <span className="flex-1 text-center text-sm font-mono">
-            {valA ? <span className="text-success">✔</span> : <span className="text-text-muted">✖</span>}
-          </span>
-          <span className="flex-1 text-center text-sm font-mono">
-            {valB ? <span className="text-success">✔</span> : <span className="text-text-muted">✖</span>}
-          </span>
+      <div className="py-3 border-b border-border last:border-b-0">
+        {/* Label in all-caps */}
+        <div className="text-xs font-semibold text-text-secondary uppercase tracking-wider mb-2">
+          {field.label}
         </div>
+        {/* Values with car names */}
+        <div className="flex gap-4">
+          <div className="flex-1 flex items-center gap-1.5 text-sm">
+            {valA ? (
+              <span className="text-success font-bold">✔</span>
+            ) : (
+              <span className="text-text-muted">✖</span>
+            )}
+            <span className="text-text-primary text-xs">{carA.make} {carA.model}</span>
+          </div>
+          <div className="flex-1 flex items-center gap-1.5 text-sm">
+            {valB ? (
+              <span className="text-success font-bold">✔</span>
+            ) : (
+              <span className="text-text-muted">✖</span>
+            )}
+            <span className="text-text-primary text-xs">{carB.make} {carB.model}</span>
+          </div>
+        </div>
+        {/* Description */}
+        {description && (
+          <p className="text-xs text-text-muted mt-1.5 leading-relaxed">{description}</p>
+        )}
       </div>
     )
   }
 
+  // String field row
   if (isStringField) {
-    const parts = field.key.split('.')
-    let valA: unknown = carA
-    let valB: unknown = carB
-    for (const p of parts) {
-      valA = (valA as Record<string, unknown>)?.[p]
-      valB = (valB as Record<string, unknown>)?.[p]
-    }
-    const strA = typeof valA === 'string' ? valA : null
-    const strB = typeof valB === 'string' ? valB : null
+    const strA = getStringValue(carA, field.key)
+    const strB = getStringValue(carB, field.key)
     if (!strA && !strB) return null
 
     return (
-      <div className="flex items-center py-3 border-b border-border last:border-b-0">
-        <span className="w-40 flex-shrink-0 text-sm text-text-secondary">{field.label}</span>
-        <div className="flex-1 flex">
-          <span className="flex-1 text-center text-sm font-mono text-text-primary">{strA || '—'}</span>
-          <span className="flex-1 text-center text-sm font-mono text-text-primary">{strB || '—'}</span>
+      <div className="py-3 border-b border-border last:border-b-0">
+        {/* Label in all-caps */}
+        <div className="text-xs font-semibold text-text-secondary uppercase tracking-wider mb-2">
+          {field.label}
         </div>
+        {/* String values */}
+        <div className="flex gap-4">
+          <span className="flex-1 text-sm text-text-primary">{strA || '—'}</span>
+          <span className="flex-1 text-sm text-text-primary">{strB || '—'}</span>
+        </div>
+        {/* Description */}
+        {description && (
+          <p className="text-xs text-text-muted mt-1.5 leading-relaxed">{description}</p>
+        )}
       </div>
     )
   }
 
+  // Numeric field row
   const valA = getSpecValue(carA, field.key)
   const valB = getSpecValue(carB, field.key)
   if (valA === null && valB === null) return null
@@ -79,43 +113,54 @@ export default function SpecRow({ field, carA, carB }: SpecRowProps) {
 
   return (
     <div className="py-3 border-b border-border last:border-b-0">
-      <div className="flex items-center mb-1.5">
-        <span className="w-40 flex-shrink-0 text-sm text-text-secondary">{field.label}</span>
-        <div className="flex-1 flex gap-8">
-          <div className="flex-1 flex items-center gap-2">
-            <span className="text-sm font-mono text-text-primary min-w-[60px] text-right">
+      {/* Label in all-caps */}
+      <div className="text-xs font-semibold text-text-secondary uppercase tracking-wider mb-2">
+        {field.label}
+      </div>
+      {/* Numeric values */}
+      <div className="flex gap-4">
+        <div className="flex-1">
+          <div className="flex items-center gap-1.5">
+            <span className="text-sm font-semibold text-text-primary">
               {formatNumeric(valA, field.unit)}
             </span>
             {winner === 'a' && <span className="text-success text-xs font-bold">✓</span>}
           </div>
-          <div className="flex-1 flex items-center gap-2">
-            <span className="text-sm font-mono text-text-primary min-w-[60px] text-right">
+        </div>
+        <div className="flex-1">
+          <div className="flex items-center gap-1.5">
+            <span className="text-sm font-semibold text-text-primary">
               {formatNumeric(valB, field.unit)}
             </span>
             {winner === 'b' && <span className="text-success text-xs font-bold">✓</span>}
           </div>
         </div>
       </div>
-      <div className="flex gap-8 ml-40">
-        <div className="flex-1 h-2 bg-surface-elevated rounded-full overflow-hidden">
+      {/* Bars below values */}
+      <div className="flex gap-4 mt-1.5">
+        <div className={`flex-1 h-2 rounded-full overflow-hidden ${maxVal === 0 ? 'bg-gray-100' : 'bg-gray-100'}`}>
           <div
             className="h-full rounded-full transition-all duration-500"
             style={{
               width: `${widthA}%`,
-              backgroundColor: winner === 'a' ? '#22C55E' : '#3B82F6',
+              backgroundColor: winner === 'a' ? '#2FB344' : '#206BC4',
             }}
           />
         </div>
-        <div className="flex-1 h-2 bg-surface-elevated rounded-full overflow-hidden">
+        <div className={`flex-1 h-2 rounded-full overflow-hidden ${maxVal === 0 ? 'bg-gray-100' : 'bg-gray-100'}`}>
           <div
             className="h-full rounded-full transition-all duration-500"
             style={{
               width: `${widthB}%`,
-              backgroundColor: winner === 'b' ? '#22C55E' : '#8B5CF6',
+              backgroundColor: winner === 'b' ? '#2FB344' : '#AE3EC9',
             }}
           />
         </div>
       </div>
+      {/* Description */}
+      {description && (
+        <p className="text-xs text-text-muted mt-1.5 leading-relaxed">{description}</p>
+      )}
     </div>
   )
 }

@@ -14,14 +14,14 @@ export default function TldrSection({ tldr, carAName, carBName }: { tldr: TldrRe
           onClick={() => setOpenA(!openA)}
           className="w-full px-6 py-4 flex items-center justify-between hover:bg-surface-elevated/50 transition-colors"
         >
-          <span className="font-semibold text-sm">Why is {carAName} better than {carBName}?</span>
+          <span className="font-semibold text-sm text-text-primary">Why is {carAName} better than {carBName}?</span>
           {openA ? <ChevronUp size={18} className="text-text-muted" /> : <ChevronDown size={18} className="text-text-muted" />}
         </button>
         {openA && (
           <div className="px-6 pb-4 space-y-2">
             {tldr.advantagesA.map((adv, i) => (
               <div key={i} className="flex items-start gap-2 text-sm text-text-secondary">
-                <span className="text-success mt-0.5 flex-shrink-0">✓</span>
+                <span className="text-success mt-0.5 flex-shrink-0 font-bold">✓</span>
                 <span>{adv.text}</span>
               </div>
             ))}
@@ -41,14 +41,14 @@ export default function TldrSection({ tldr, carAName, carBName }: { tldr: TldrRe
           onClick={() => setOpenB(!openB)}
           className="w-full px-6 py-4 flex items-center justify-between hover:bg-surface-elevated/50 transition-colors"
         >
-          <span className="font-semibold text-sm">Why is {carBName} better than {carAName}?</span>
+          <span className="font-semibold text-sm text-text-primary">Why is {carBName} better than {carAName}?</span>
           {openB ? <ChevronUp size={18} className="text-text-muted" /> : <ChevronDown size={18} className="text-text-muted" />}
         </button>
         {openB && (
           <div className="px-6 pb-4 space-y-2">
             {tldr.advantagesB.map((adv, i) => (
               <div key={i} className="flex items-start gap-2 text-sm text-text-secondary">
-                <span className="text-success mt-0.5 flex-shrink-0">✓</span>
+                <span className="text-success mt-0.5 flex-shrink-0 font-bold">✓</span>
                 <span>{adv.text}</span>
               </div>
             ))}

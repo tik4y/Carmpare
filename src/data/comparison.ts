@@ -65,6 +65,40 @@ export const SPEC_GROUPS: SpecGroup[] = [
   },
 ]
 
+export const SPEC_DESCRIPTIONS: Record<string, string> = {
+  'performance.horsepower': 'Horsepower measures the engine\'s power output. More horsepower generally means faster acceleration and higher top speed.',
+  'performance.torque_lbft': 'Torque is the rotational force produced by the engine. Higher torque provides stronger pulling power and quicker acceleration from a stop.',
+  'performance.zero_to_60_s': 'The time it takes for the vehicle to accelerate from 0 to 60 mph. Lower times indicate quicker acceleration.',
+  'performance.cylinders': 'The number of cylinders in the engine. More cylinders typically mean more power but also higher fuel consumption.',
+  'performance.displacement_l': 'Engine displacement is the total volume of all cylinders. Larger displacement generally produces more power and torque.',
+  'performance.turbo': 'A turbocharger forces more air into the engine, increasing power output without significantly increasing engine size.',
+  'performance.supercharger': 'A supercharger is a belt-driven compressor that forces more air into the engine for increased power output.',
+  'efficiency.city_mpg': 'Fuel economy rating for city driving conditions, measured in miles per gallon. Higher numbers mean lower fuel costs in urban areas.',
+  'efficiency.highway_mpg': 'Fuel economy rating for highway driving conditions, measured in miles per gallon. Higher numbers mean lower fuel costs on long trips.',
+  'efficiency.combined_mpg': 'Combined fuel economy rating from the EPA. It represents a mix of 55% city and 45% highway driving.',
+  'efficiency.co2_g_mi': 'Tailpipe CO₂ emissions in grams per mile. Lower numbers mean a cleaner vehicle with less environmental impact.',
+  'efficiency.annual_fuel_cost': 'Estimated annual fuel cost based on EPA fuel economy ratings and average fuel prices.',
+  'efficiency.ev_range_mi': 'The estimated range of an electric vehicle on a full charge, measured in miles.',
+  'efficiency.mpge': 'Miles per gallon equivalent for electric and plug-in hybrid vehicles. It represents how far a vehicle can travel on the energy equivalent of one gallon of gasoline.',
+  'efficiency.fuel_type': 'The type of fuel the vehicle uses, such as regular gasoline, premium gasoline, diesel, or electricity.',
+  'dimensions.length_in': 'The overall length of the vehicle from front bumper to rear bumper. Affects maneuverability and parking ease.',
+  'dimensions.width_in': 'The overall width of the vehicle excluding side mirrors. Impacts interior shoulder room and ease of parking.',
+  'dimensions.height_in': 'The overall height of the vehicle from the ground to the highest point of the roof.',
+  'dimensions.wheelbase_in': 'The distance between the centers of the front and rear wheels. A longer wheelbase typically provides a smoother ride and more interior space.',
+  'dimensions.curb_weight_lbs': 'The weight of the vehicle with standard equipment and a full tank of fuel. Lighter vehicles generally have better fuel economy and handling.',
+  'dimensions.gvwr_lbs': 'Gross Vehicle Weight Rating — the maximum allowable total weight of the vehicle including passengers, cargo, and fluids.',
+  'dimensions.cargo_cuft': 'The total cargo volume behind the rear seats, measured in cubic feet. More cargo space means greater utility.',
+  'dimensions.seating': 'The maximum number of passengers the vehicle can seat, including the driver.',
+  'dimensions.doors': 'The total number of side doors on the vehicle.',
+  'drivetrain.drive_type': 'Which wheels receive power from the engine — front-wheel drive, rear-wheel drive, all-wheel drive, or four-wheel drive.',
+  'drivetrain.transmission': 'The type and number of gears in the transmission. More gears can improve both performance and fuel efficiency.',
+  'safety.front_airbags': 'Front airbags deploy in the event of a frontal collision to protect the driver and front passenger from impact.',
+  'safety.side_airbags': 'Side airbags deploy from the seats or doors to protect occupants during side-impact collisions.',
+  'safety.knee_airbags': 'Knee airbags deploy below the dashboard to protect the driver\'s and front passenger\'s knees in a collision.',
+  'safety.abs': 'Anti-lock Braking System prevents the wheels from locking up during hard braking, helping the driver maintain steering control.',
+  'safety.stability_control': 'Electronic Stability Control helps prevent skidding and loss of control by automatically applying brakes to individual wheels.',
+}
+
 export function generateTldr(carA: Car, carB: Car): TldrResult {
   const advantagesA: TldrResult['advantagesA'] = []
   const advantagesB: TldrResult['advantagesB'] = []
