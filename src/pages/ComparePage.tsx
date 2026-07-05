@@ -4,6 +4,7 @@ import { useComparison } from '../hooks/useComparison'
 import CompareHero from '../components/Compare/CompareHero'
 import TldrSection from '../components/Compare/TldrSection'
 import SpecSection from '../components/Compare/SpecSection'
+import RadarChart from '../components/Compare/RadarChart'
 import { SPEC_GROUPS } from '../data/comparison'
 
 export default function ComparePage() {
@@ -39,6 +40,10 @@ export default function ComparePage() {
         {SPEC_GROUPS.map((group) => (
           <SpecSection key={group.title} group={group} carA={carA} carB={carB} />
         ))}
+
+        <div className="mt-6">
+          <RadarChart carA={carA} carB={carB} />
+        </div>
       </div>
     </div>
   )
