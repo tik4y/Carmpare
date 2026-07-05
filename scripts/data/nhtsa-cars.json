@@ -1,0 +1,10908 @@
+[
+  {
+    "make": "TOYOTA",
+    "model": "Corolla",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2208
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2209
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Yaris",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2464
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Avalon",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2465
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Camry",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2469
+  },
+  {
+    "make": "TOYOTA",
+    "model": "FCHV-adv",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 3155
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Celica",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 3645
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Supra",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 3647
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Paseo",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 3649
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Mirai",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 10198
+  },
+  {
+    "make": "TOYOTA",
+    "model": "86",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 13602
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius C",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 13823
+  },
+  {
+    "make": "TOYOTA",
+    "model": "C-HR",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 17213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius Prime (PHEV)",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 21950
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2208
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2209
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Yaris",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2464
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Avalon",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2465
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Camry",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2469
+  },
+  {
+    "make": "TOYOTA",
+    "model": "FCHV-adv",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 3155
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Celica",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 3645
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Supra",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 3647
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Paseo",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 3649
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Mirai",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 10198
+  },
+  {
+    "make": "TOYOTA",
+    "model": "C-HR",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 17213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius Prime (PHEV)",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 21950
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2208
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2209
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Yaris",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2464
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Avalon",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2465
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Camry",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2469
+  },
+  {
+    "make": "TOYOTA",
+    "model": "FCHV-adv",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 3155
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Celica",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 3645
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Supra",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 3647
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Paseo",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 3649
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Mirai",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 10198
+  },
+  {
+    "make": "TOYOTA",
+    "model": "C-HR",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 17213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius Prime (PHEV)",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 21950
+  },
+  {
+    "make": "TOYOTA",
+    "model": "GR86",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 29364
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2208
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2209
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Yaris",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2464
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Camry",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2469
+  },
+  {
+    "make": "TOYOTA",
+    "model": "FCHV-adv",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 3155
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Celica",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 3645
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Supra",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 3647
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Paseo",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 3649
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Mirai",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 10198
+  },
+  {
+    "make": "TOYOTA",
+    "model": "C-HR",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 17213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius Prime (PHEV)",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 21950
+  },
+  {
+    "make": "TOYOTA",
+    "model": "GR86",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 29364
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Crown",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 31077
+  },
+  {
+    "make": "TOYOTA",
+    "model": "GR Corolla",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 31079
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2208
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2209
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Yaris",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2464
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Camry",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2469
+  },
+  {
+    "make": "TOYOTA",
+    "model": "FCHV-adv",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 3155
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Celica",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 3645
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Supra",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 3647
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Paseo",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 3649
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Mirai",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 10198
+  },
+  {
+    "make": "TOYOTA",
+    "model": "C-HR",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 17213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius Prime (PHEV)",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 21950
+  },
+  {
+    "make": "TOYOTA",
+    "model": "GR86",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 29364
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Crown",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 31077
+  },
+  {
+    "make": "TOYOTA",
+    "model": "GR Corolla",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 31079
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2208
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2209
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Yaris",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2464
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Camry",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2469
+  },
+  {
+    "make": "TOYOTA",
+    "model": "FCHV-adv",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 3155
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Celica",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 3645
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Supra",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 3647
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Paseo",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 3649
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Mirai",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 10198
+  },
+  {
+    "make": "TOYOTA",
+    "model": "C-HR",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 17213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius Prime (PHEV)",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 21950
+  },
+  {
+    "make": "TOYOTA",
+    "model": "GR86",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 29364
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Crown",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 31077
+  },
+  {
+    "make": "TOYOTA",
+    "model": "GR Corolla",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 31079
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Crown Signia",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 34866
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2208
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2209
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Yaris",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2464
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Camry",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2469
+  },
+  {
+    "make": "TOYOTA",
+    "model": "FCHV-adv",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 3155
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Celica",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 3645
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Supra",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 3647
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Paseo",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 3649
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Mirai",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 10198
+  },
+  {
+    "make": "TOYOTA",
+    "model": "C-HR",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 17213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Prius Prime (PHEV)",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 21950
+  },
+  {
+    "make": "TOYOTA",
+    "model": "GR86",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 29364
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Crown",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 31077
+  },
+  {
+    "make": "TOYOTA",
+    "model": "GR Corolla",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 31079
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Crown Signia",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 34866
+  },
+  {
+    "make": "HONDA",
+    "model": "Accord",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 1861
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 1863
+  },
+  {
+    "make": "HONDA",
+    "model": "Insight",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 1870
+  },
+  {
+    "make": "HONDA",
+    "model": "Fit",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 2127
+  },
+  {
+    "make": "HONDA",
+    "model": "Clarity",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 14249
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Type R",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 31535
+  },
+  {
+    "make": "HONDA",
+    "model": "Accord",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 1861
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 1863
+  },
+  {
+    "make": "HONDA",
+    "model": "Insight",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 1870
+  },
+  {
+    "make": "HONDA",
+    "model": "Clarity",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 14249
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Type R",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 31535
+  },
+  {
+    "make": "HONDA",
+    "model": "Accord",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 1861
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 1863
+  },
+  {
+    "make": "HONDA",
+    "model": "Insight",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 1870
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Si",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 29417
+  },
+  {
+    "make": "HONDA",
+    "model": "Accord",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 1861
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 1863
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Si",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 29417
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Type R",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 31535
+  },
+  {
+    "make": "HONDA",
+    "model": "Accord",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 1861
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 1863
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Si",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 29417
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Type R",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 31535
+  },
+  {
+    "make": "HONDA",
+    "model": "Accord",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 1861
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 1863
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Si",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 29417
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Type R",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 31535
+  },
+  {
+    "make": "HONDA",
+    "model": "Accord",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 1861
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 1863
+  },
+  {
+    "make": "HONDA",
+    "model": "Prelude",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 5107
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Si",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 29417
+  },
+  {
+    "make": "HONDA",
+    "model": "Civic Type R",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 31535
+  },
+  {
+    "make": "FORD",
+    "model": "Focus",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1779
+  },
+  {
+    "make": "FORD",
+    "model": "Fusion",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1780
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1781
+  },
+  {
+    "make": "FORD",
+    "model": "GT",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 2346
+  },
+  {
+    "make": "FORD",
+    "model": "Fiesta",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 3267
+  },
+  {
+    "make": "FORD",
+    "model": "'34",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 14930
+  },
+  {
+    "make": "FORD",
+    "model": "Focus",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1779
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1781
+  },
+  {
+    "make": "FORD",
+    "model": "GT",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 2346
+  },
+  {
+    "make": "FORD",
+    "model": "Fiesta",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 3267
+  },
+  {
+    "make": "FORD",
+    "model": "'34",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 14930
+  },
+  {
+    "make": "FORD",
+    "model": "Focus",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1779
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1781
+  },
+  {
+    "make": "FORD",
+    "model": "GT",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 2346
+  },
+  {
+    "make": "FORD",
+    "model": "Fiesta",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 3267
+  },
+  {
+    "make": "FORD",
+    "model": "'34",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 14930
+  },
+  {
+    "make": "FORD",
+    "model": "Focus",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1779
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1781
+  },
+  {
+    "make": "FORD",
+    "model": "Fiesta",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 3267
+  },
+  {
+    "make": "FORD",
+    "model": "'34",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 14930
+  },
+  {
+    "make": "FORD",
+    "model": "GT MKII",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 31551
+  },
+  {
+    "make": "FORD",
+    "model": "Focus",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1779
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1781
+  },
+  {
+    "make": "FORD",
+    "model": "Fiesta",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 3267
+  },
+  {
+    "make": "FORD",
+    "model": "'34",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 14930
+  },
+  {
+    "make": "FORD",
+    "model": "GT MKII",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 31551
+  },
+  {
+    "make": "FORD",
+    "model": "Focus",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1779
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1781
+  },
+  {
+    "make": "FORD",
+    "model": "Fiesta",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 3267
+  },
+  {
+    "make": "FORD",
+    "model": "'34",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 14930
+  },
+  {
+    "make": "FORD",
+    "model": "GT MKII",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 31551
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang GTD",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 35300
+  },
+  {
+    "make": "FORD",
+    "model": "Focus",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1779
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1781
+  },
+  {
+    "make": "FORD",
+    "model": "Fiesta",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 3267
+  },
+  {
+    "make": "FORD",
+    "model": "'34",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 14930
+  },
+  {
+    "make": "FORD",
+    "model": "GT MKII",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 31551
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang GTD",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 35300
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Aveo",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1828
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Camaro",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1829
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Caprice Police Vehicle",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1830
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Corvette",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1831
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Cruze",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1832
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Impala",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1833
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Malibu",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1834
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Sonic",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1835
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Spark",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1836
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "SS",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1837
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Volt",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1838
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Geo Prizm",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 3531
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Bolt EV",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 13672
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Aveo",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1828
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Camaro",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1829
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Caprice Police Vehicle",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1830
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Corvette",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1831
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Cruze",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1832
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Impala",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1833
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Malibu",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1834
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Sonic",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1835
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Spark",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1836
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "SS",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1837
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Volt",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1838
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Geo Prizm",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 3531
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Bolt EV",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 13672
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Onix",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 27445
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Aveo",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1828
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Camaro",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1829
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Caprice Police Vehicle",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1830
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Corvette",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1831
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Cruze",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1832
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Impala",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1833
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Malibu",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1834
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Sonic",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1835
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Spark",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1836
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "SS",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1837
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Volt",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1838
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Geo Prizm",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 3531
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Bolt EV",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 13672
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Onix",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 27445
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Bolt EUV",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 30005
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Aveo",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1828
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Camaro",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1829
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Caprice Police Vehicle",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1830
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Corvette",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1831
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Cruze",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1832
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Impala",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1833
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Malibu",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1834
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Sonic",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1835
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Spark",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1836
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "SS",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1837
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Volt",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1838
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Geo Prizm",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 3531
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Bolt EV",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 13672
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Onix",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 27445
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Bolt EUV",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 30005
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Aveo",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1828
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Camaro",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1829
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Caprice Police Vehicle",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1830
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Corvette",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1831
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Cruze",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1832
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Impala",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1833
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Malibu",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1834
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Sonic",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1835
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Spark",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1836
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "SS",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1837
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Volt",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1838
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Geo Prizm",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 3531
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Onix",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 27445
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Aveo",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1828
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Camaro",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1829
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Caprice Police Vehicle",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1830
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Corvette",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1831
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Cruze",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1832
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Impala",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1833
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Malibu",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1834
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Sonic",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1835
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Spark",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1836
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "SS",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1837
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Volt",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1838
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Geo Prizm",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 3531
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Onix",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 27445
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Aveo",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1828
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Camaro",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1829
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Caprice Police Vehicle",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1830
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Corvette",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1831
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Cruze",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1832
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Impala",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1833
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Malibu",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1834
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Sonic",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1835
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Spark",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1836
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "SS",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1837
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Volt",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1838
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Geo Prizm",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 3531
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Onix",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 27445
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 3133
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Passat",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 3134
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 3137
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf SportWagen",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 5059
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "e-Golf",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 8118
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf GTI",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 13670
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf R",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 13844
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf Alltrack",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 24230
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Arteon",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 25871
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 3133
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Passat",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 3134
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 3137
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf GTI",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 13670
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Arteon",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 25871
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta GLI",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 29681
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Passat",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 3134
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 3137
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf GTI",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 13670
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf R",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 13844
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Arteon",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 25871
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta GLI",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 29681
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 3137
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf GTI",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 13670
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf R",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 13844
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Arteon",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 25871
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta GLI",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 29681
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta",
+    "year": 2024,
+    "make_id": 482,
+    "model_id": 3137
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf GTI",
+    "year": 2024,
+    "make_id": 482,
+    "model_id": 13670
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf R",
+    "year": 2024,
+    "make_id": 482,
+    "model_id": 13844
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta GLI",
+    "year": 2024,
+    "make_id": 482,
+    "model_id": 29681
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 3137
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "GTI",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 3140
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf R",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 13844
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta GLI",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 29681
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 3137
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf GTI",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 13670
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Golf R",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 13844
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Jetta GLI",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 29681
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SL-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2079
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "E-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLS-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLA-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLA-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "S-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2086
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SLS-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "B-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2113
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "AMG GT",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 5881
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SLC-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 11452
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "A-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 24879
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SL-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2079
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "E-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLS-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLA-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "S-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2086
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SLS-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "B-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2113
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "AMG GT",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 5881
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "A-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 24879
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SL-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2079
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "E-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLS-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLA-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "S-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2086
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SLS-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "B-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2113
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "AMG GT",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 5881
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "A-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 24879
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-Class Sedan",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 29045
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SL-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 2079
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "E-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 2081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLS-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 2082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLA-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 2083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "S-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 2086
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "AMG GT",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 5881
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-Class Sedan",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 29045
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-Class Sedan",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 30229
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SL-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 2079
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "E-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 2081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLA-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 2083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "S-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 2086
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "AMG GT",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 5881
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-Class Sedan",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 29045
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-Class Sedan",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 30229
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLE",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 33769
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SL-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 2079
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "E-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 2081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLA-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 2083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "S-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 2086
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "AMG GT",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 5881
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-Class Sedan",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 29045
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-Class Sedan",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 30229
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLE",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 33769
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "SL-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 2079
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "E-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 2081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLA-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 2083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "S-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 2086
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "AMG GT",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 5881
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-Class Sedan",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 29045
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-Class Sedan",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 30229
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "CLE",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 33769
+  },
+  {
+    "make": "TESLA",
+    "model": "Model S",
+    "year": 2020,
+    "make_id": 441,
+    "model_id": 1685
+  },
+  {
+    "make": "TESLA",
+    "model": "Model X",
+    "year": 2020,
+    "make_id": 441,
+    "model_id": 10199
+  },
+  {
+    "make": "TESLA",
+    "model": "Model 3",
+    "year": 2020,
+    "make_id": 441,
+    "model_id": 17834
+  },
+  {
+    "make": "TESLA",
+    "model": "Model Y",
+    "year": 2020,
+    "make_id": 441,
+    "model_id": 27027
+  },
+  {
+    "make": "TESLA",
+    "model": "Model S",
+    "year": 2021,
+    "make_id": 441,
+    "model_id": 1685
+  },
+  {
+    "make": "TESLA",
+    "model": "Model X",
+    "year": 2021,
+    "make_id": 441,
+    "model_id": 10199
+  },
+  {
+    "make": "TESLA",
+    "model": "Model 3",
+    "year": 2021,
+    "make_id": 441,
+    "model_id": 17834
+  },
+  {
+    "make": "TESLA",
+    "model": "Model Y",
+    "year": 2021,
+    "make_id": 441,
+    "model_id": 27027
+  },
+  {
+    "make": "TESLA",
+    "model": "Model S",
+    "year": 2022,
+    "make_id": 441,
+    "model_id": 1685
+  },
+  {
+    "make": "TESLA",
+    "model": "Model 3",
+    "year": 2022,
+    "make_id": 441,
+    "model_id": 17834
+  },
+  {
+    "make": "TESLA",
+    "model": "Model S",
+    "year": 2023,
+    "make_id": 441,
+    "model_id": 1685
+  },
+  {
+    "make": "TESLA",
+    "model": "Model 3",
+    "year": 2023,
+    "make_id": 441,
+    "model_id": 17834
+  },
+  {
+    "make": "TESLA",
+    "model": "Model S",
+    "year": 2024,
+    "make_id": 441,
+    "model_id": 1685
+  },
+  {
+    "make": "TESLA",
+    "model": "Model 3",
+    "year": 2024,
+    "make_id": 441,
+    "model_id": 17834
+  },
+  {
+    "make": "TESLA",
+    "model": "Model S",
+    "year": 2025,
+    "make_id": 441,
+    "model_id": 1685
+  },
+  {
+    "make": "TESLA",
+    "model": "Model 3",
+    "year": 2025,
+    "make_id": 441,
+    "model_id": 17834
+  },
+  {
+    "make": "TESLA",
+    "model": "Model S",
+    "year": 2026,
+    "make_id": 441,
+    "model_id": 1685
+  },
+  {
+    "make": "TESLA",
+    "model": "Model 3",
+    "year": 2026,
+    "make_id": 441,
+    "model_id": 17834
+  },
+  {
+    "make": "TESLA",
+    "model": "Cybercab",
+    "year": 2026,
+    "make_id": 441,
+    "model_id": 38037
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e",
+    "year": 2020,
+    "make_id": 471,
+    "model_id": 13975
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e EV",
+    "year": 2020,
+    "make_id": 471,
+    "model_id": 18979
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e",
+    "year": 2021,
+    "make_id": 471,
+    "model_id": 13975
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e EV",
+    "year": 2021,
+    "make_id": 471,
+    "model_id": 18979
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e",
+    "year": 2022,
+    "make_id": 471,
+    "model_id": 13975
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e EV",
+    "year": 2022,
+    "make_id": 471,
+    "model_id": 18979
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e",
+    "year": 2023,
+    "make_id": 471,
+    "model_id": 13975
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e EV",
+    "year": 2023,
+    "make_id": 471,
+    "model_id": 18979
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e",
+    "year": 2024,
+    "make_id": 471,
+    "model_id": 13975
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e EV",
+    "year": 2024,
+    "make_id": 471,
+    "model_id": 18979
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e",
+    "year": 2025,
+    "make_id": 471,
+    "model_id": 13975
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e EV",
+    "year": 2025,
+    "make_id": 471,
+    "model_id": 18979
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e",
+    "year": 2026,
+    "make_id": 471,
+    "model_id": 13975
+  },
+  {
+    "make": "OPEL",
+    "model": "Ampera-e EV",
+    "year": 2026,
+    "make_id": 471,
+    "model_id": 18979
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "300",
+    "year": 2020,
+    "make_id": 477,
+    "model_id": 1878
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "300",
+    "year": 2021,
+    "make_id": 477,
+    "model_id": 1878
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "300",
+    "year": 2022,
+    "make_id": 477,
+    "model_id": 1878
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "300",
+    "year": 2023,
+    "make_id": 477,
+    "model_id": 1878
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "300",
+    "year": 2024,
+    "make_id": 477,
+    "model_id": 1878
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "300",
+    "year": 2025,
+    "make_id": 477,
+    "model_id": 1878
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "300",
+    "year": 2026,
+    "make_id": 477,
+    "model_id": 1878
+  },
+  {
+    "make": "BMW",
+    "model": "740i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 1720
+  },
+  {
+    "make": "BMW",
+    "model": "750i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 1722
+  },
+  {
+    "make": "BMW",
+    "model": "Z4",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 1725
+  },
+  {
+    "make": "BMW",
+    "model": "M5",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 2024
+  },
+  {
+    "make": "BMW",
+    "model": "228i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 2170
+  },
+  {
+    "make": "BMW",
+    "model": "M235i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 2171
+  },
+  {
+    "make": "BMW",
+    "model": "i3",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 2178
+  },
+  {
+    "make": "BMW",
+    "model": "i8",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 2179
+  },
+  {
+    "make": "BMW",
+    "model": "530i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 2585
+  },
+  {
+    "make": "BMW",
+    "model": "330i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 2777
+  },
+  {
+    "make": "BMW",
+    "model": "540i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 5195
+  },
+  {
+    "make": "BMW",
+    "model": "M2",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 9567
+  },
+  {
+    "make": "BMW",
+    "model": "M4",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 9570
+  },
+  {
+    "make": "BMW",
+    "model": "230i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 13825
+  },
+  {
+    "make": "BMW",
+    "model": "M240i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 13826
+  },
+  {
+    "make": "BMW",
+    "model": "430i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 13827
+  },
+  {
+    "make": "BMW",
+    "model": "440i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 13828
+  },
+  {
+    "make": "BMW",
+    "model": "B7",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 13834
+  },
+  {
+    "make": "BMW",
+    "model": "530e",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 20813
+  },
+  {
+    "make": "BMW",
+    "model": "M550i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 20814
+  },
+  {
+    "make": "BMW",
+    "model": "M760i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 20815
+  },
+  {
+    "make": "BMW",
+    "model": "M340i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 26481
+  },
+  {
+    "make": "BMW",
+    "model": "745e",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 26482
+  },
+  {
+    "make": "BMW",
+    "model": "840i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 26483
+  },
+  {
+    "make": "BMW",
+    "model": "M850i",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 26484
+  },
+  {
+    "make": "BMW",
+    "model": "M8",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 26485
+  },
+  {
+    "make": "BMW",
+    "model": "M3",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 1710
+  },
+  {
+    "make": "BMW",
+    "model": "740i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 1720
+  },
+  {
+    "make": "BMW",
+    "model": "750i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 1722
+  },
+  {
+    "make": "BMW",
+    "model": "Z4",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 1725
+  },
+  {
+    "make": "BMW",
+    "model": "M5",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 2024
+  },
+  {
+    "make": "BMW",
+    "model": "228i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 2170
+  },
+  {
+    "make": "BMW",
+    "model": "M235i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 2171
+  },
+  {
+    "make": "BMW",
+    "model": "i3",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 2178
+  },
+  {
+    "make": "BMW",
+    "model": "530i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 2585
+  },
+  {
+    "make": "BMW",
+    "model": "330i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 2777
+  },
+  {
+    "make": "BMW",
+    "model": "540i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 5195
+  },
+  {
+    "make": "BMW",
+    "model": "M2",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 9567
+  },
+  {
+    "make": "BMW",
+    "model": "330e",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 9569
+  },
+  {
+    "make": "BMW",
+    "model": "M4",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 9570
+  },
+  {
+    "make": "BMW",
+    "model": "230i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 13825
+  },
+  {
+    "make": "BMW",
+    "model": "M240i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 13826
+  },
+  {
+    "make": "BMW",
+    "model": "430i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 13827
+  },
+  {
+    "make": "BMW",
+    "model": "B7",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 13834
+  },
+  {
+    "make": "BMW",
+    "model": "530e",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 20813
+  },
+  {
+    "make": "BMW",
+    "model": "M550i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 20814
+  },
+  {
+    "make": "BMW",
+    "model": "M760i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 20815
+  },
+  {
+    "make": "BMW",
+    "model": "M340i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 26481
+  },
+  {
+    "make": "BMW",
+    "model": "745e",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 26482
+  },
+  {
+    "make": "BMW",
+    "model": "840i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 26483
+  },
+  {
+    "make": "BMW",
+    "model": "M850i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 26484
+  },
+  {
+    "make": "BMW",
+    "model": "M8",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 26485
+  },
+  {
+    "make": "BMW",
+    "model": "M440i",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 28100
+  },
+  {
+    "make": "BMW",
+    "model": "M3",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 1710
+  },
+  {
+    "make": "BMW",
+    "model": "740Li",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 1721
+  },
+  {
+    "make": "BMW",
+    "model": "750i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 1722
+  },
+  {
+    "make": "BMW",
+    "model": "750Li",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 1723
+  },
+  {
+    "make": "BMW",
+    "model": "Z4",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 1725
+  },
+  {
+    "make": "BMW",
+    "model": "M5",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 2024
+  },
+  {
+    "make": "BMW",
+    "model": "228i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 2170
+  },
+  {
+    "make": "BMW",
+    "model": "M235i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 2171
+  },
+  {
+    "make": "BMW",
+    "model": "530i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 2585
+  },
+  {
+    "make": "BMW",
+    "model": "330i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 2777
+  },
+  {
+    "make": "BMW",
+    "model": "540i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 5195
+  },
+  {
+    "make": "BMW",
+    "model": "M2",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 9567
+  },
+  {
+    "make": "BMW",
+    "model": "330e",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 9569
+  },
+  {
+    "make": "BMW",
+    "model": "M4",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 9570
+  },
+  {
+    "make": "BMW",
+    "model": "230i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 13825
+  },
+  {
+    "make": "BMW",
+    "model": "M240i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 13826
+  },
+  {
+    "make": "BMW",
+    "model": "430i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 13827
+  },
+  {
+    "make": "BMW",
+    "model": "B7",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 13834
+  },
+  {
+    "make": "BMW",
+    "model": "530e",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 20813
+  },
+  {
+    "make": "BMW",
+    "model": "M550i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 20814
+  },
+  {
+    "make": "BMW",
+    "model": "M340i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 26481
+  },
+  {
+    "make": "BMW",
+    "model": "840i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 26483
+  },
+  {
+    "make": "BMW",
+    "model": "M850i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 26484
+  },
+  {
+    "make": "BMW",
+    "model": "M8",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 26485
+  },
+  {
+    "make": "BMW",
+    "model": "M440i",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 28100
+  },
+  {
+    "make": "BMW",
+    "model": "M760Li",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 29050
+  },
+  {
+    "make": "BMW",
+    "model": "745Le",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 29051
+  },
+  {
+    "make": "BMW",
+    "model": "i4",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 29579
+  },
+  {
+    "make": "BMW",
+    "model": "Alpina B8",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 31653
+  },
+  {
+    "make": "BMW",
+    "model": "M3",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 1710
+  },
+  {
+    "make": "BMW",
+    "model": "740i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 1720
+  },
+  {
+    "make": "BMW",
+    "model": "Z4",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 1725
+  },
+  {
+    "make": "BMW",
+    "model": "M5",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 2024
+  },
+  {
+    "make": "BMW",
+    "model": "228i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 2170
+  },
+  {
+    "make": "BMW",
+    "model": "M235i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 2171
+  },
+  {
+    "make": "BMW",
+    "model": "530i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 2585
+  },
+  {
+    "make": "BMW",
+    "model": "330i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 2777
+  },
+  {
+    "make": "BMW",
+    "model": "760i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 2804
+  },
+  {
+    "make": "BMW",
+    "model": "540i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 5195
+  },
+  {
+    "make": "BMW",
+    "model": "M2",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 9567
+  },
+  {
+    "make": "BMW",
+    "model": "340i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 9568
+  },
+  {
+    "make": "BMW",
+    "model": "330e",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 9569
+  },
+  {
+    "make": "BMW",
+    "model": "M4",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 9570
+  },
+  {
+    "make": "BMW",
+    "model": "230i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 13825
+  },
+  {
+    "make": "BMW",
+    "model": "M240i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 13826
+  },
+  {
+    "make": "BMW",
+    "model": "430i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 13827
+  },
+  {
+    "make": "BMW",
+    "model": "530e",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 20813
+  },
+  {
+    "make": "BMW",
+    "model": "M550i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 20814
+  },
+  {
+    "make": "BMW",
+    "model": "M340i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 26481
+  },
+  {
+    "make": "BMW",
+    "model": "840i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 26483
+  },
+  {
+    "make": "BMW",
+    "model": "M850i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 26484
+  },
+  {
+    "make": "BMW",
+    "model": "M8",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 26485
+  },
+  {
+    "make": "BMW",
+    "model": "M440i",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 28100
+  },
+  {
+    "make": "BMW",
+    "model": "i4",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 29579
+  },
+  {
+    "make": "BMW",
+    "model": "i7",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 30512
+  },
+  {
+    "make": "BMW",
+    "model": "Alpina B8",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 31653
+  },
+  {
+    "make": "BMW",
+    "model": "M3",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 1710
+  },
+  {
+    "make": "BMW",
+    "model": "740i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 1720
+  },
+  {
+    "make": "BMW",
+    "model": "Z4",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 1725
+  },
+  {
+    "make": "BMW",
+    "model": "228i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 2170
+  },
+  {
+    "make": "BMW",
+    "model": "M235i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 2171
+  },
+  {
+    "make": "BMW",
+    "model": "530i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 2585
+  },
+  {
+    "make": "BMW",
+    "model": "330i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 2777
+  },
+  {
+    "make": "BMW",
+    "model": "760i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 2804
+  },
+  {
+    "make": "BMW",
+    "model": "540i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 5195
+  },
+  {
+    "make": "BMW",
+    "model": "M2",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 9567
+  },
+  {
+    "make": "BMW",
+    "model": "340i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 9568
+  },
+  {
+    "make": "BMW",
+    "model": "330e",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 9569
+  },
+  {
+    "make": "BMW",
+    "model": "M4",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 9570
+  },
+  {
+    "make": "BMW",
+    "model": "230i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 13825
+  },
+  {
+    "make": "BMW",
+    "model": "M240i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 13826
+  },
+  {
+    "make": "BMW",
+    "model": "430i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 13827
+  },
+  {
+    "make": "BMW",
+    "model": "M340i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 26481
+  },
+  {
+    "make": "BMW",
+    "model": "840i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 26483
+  },
+  {
+    "make": "BMW",
+    "model": "M850i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 26484
+  },
+  {
+    "make": "BMW",
+    "model": "M8",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 26485
+  },
+  {
+    "make": "BMW",
+    "model": "M440i",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 28100
+  },
+  {
+    "make": "BMW",
+    "model": "i4",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 29579
+  },
+  {
+    "make": "BMW",
+    "model": "i7",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 30512
+  },
+  {
+    "make": "BMW",
+    "model": "Alpina B8",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 31653
+  },
+  {
+    "make": "BMW",
+    "model": "750e",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 32327
+  },
+  {
+    "make": "BMW",
+    "model": "i5",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 32328
+  },
+  {
+    "make": "BMW",
+    "model": "M3",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 1710
+  },
+  {
+    "make": "BMW",
+    "model": "740i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 1720
+  },
+  {
+    "make": "BMW",
+    "model": "Z4",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 1725
+  },
+  {
+    "make": "BMW",
+    "model": "M5",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 2024
+  },
+  {
+    "make": "BMW",
+    "model": "228i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 2170
+  },
+  {
+    "make": "BMW",
+    "model": "530i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 2585
+  },
+  {
+    "make": "BMW",
+    "model": "330i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 2777
+  },
+  {
+    "make": "BMW",
+    "model": "760i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 2804
+  },
+  {
+    "make": "BMW",
+    "model": "540i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 5195
+  },
+  {
+    "make": "BMW",
+    "model": "M2",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 9567
+  },
+  {
+    "make": "BMW",
+    "model": "M4",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 9570
+  },
+  {
+    "make": "BMW",
+    "model": "230i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 13825
+  },
+  {
+    "make": "BMW",
+    "model": "M240i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 13826
+  },
+  {
+    "make": "BMW",
+    "model": "430i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 13827
+  },
+  {
+    "make": "BMW",
+    "model": "440i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 13828
+  },
+  {
+    "make": "BMW",
+    "model": "M340i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 26481
+  },
+  {
+    "make": "BMW",
+    "model": "840i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 26483
+  },
+  {
+    "make": "BMW",
+    "model": "M850i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 26484
+  },
+  {
+    "make": "BMW",
+    "model": "M8",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 26485
+  },
+  {
+    "make": "BMW",
+    "model": "M440i",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 28100
+  },
+  {
+    "make": "BMW",
+    "model": "i4",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 29579
+  },
+  {
+    "make": "BMW",
+    "model": "i7",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 30512
+  },
+  {
+    "make": "BMW",
+    "model": "Alpina B8",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 31653
+  },
+  {
+    "make": "BMW",
+    "model": "750e",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 32327
+  },
+  {
+    "make": "BMW",
+    "model": "i5",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 32328
+  },
+  {
+    "make": "BMW",
+    "model": "550e",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 34628
+  },
+  {
+    "make": "BMW",
+    "model": "M235",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 36379
+  },
+  {
+    "make": "BMW",
+    "model": "M3",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 1710
+  },
+  {
+    "make": "BMW",
+    "model": "740i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 1720
+  },
+  {
+    "make": "BMW",
+    "model": "Z4",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 1725
+  },
+  {
+    "make": "BMW",
+    "model": "M5",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 2024
+  },
+  {
+    "make": "BMW",
+    "model": "530i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 2585
+  },
+  {
+    "make": "BMW",
+    "model": "330i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 2777
+  },
+  {
+    "make": "BMW",
+    "model": "760i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 2804
+  },
+  {
+    "make": "BMW",
+    "model": "540i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 5195
+  },
+  {
+    "make": "BMW",
+    "model": "M2",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 9567
+  },
+  {
+    "make": "BMW",
+    "model": "M4",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 9570
+  },
+  {
+    "make": "BMW",
+    "model": "230i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 13825
+  },
+  {
+    "make": "BMW",
+    "model": "M240i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 13826
+  },
+  {
+    "make": "BMW",
+    "model": "430i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 13827
+  },
+  {
+    "make": "BMW",
+    "model": "440i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 13828
+  },
+  {
+    "make": "BMW",
+    "model": "M340i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 26481
+  },
+  {
+    "make": "BMW",
+    "model": "840i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 26483
+  },
+  {
+    "make": "BMW",
+    "model": "M850i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 26484
+  },
+  {
+    "make": "BMW",
+    "model": "M440i",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 28100
+  },
+  {
+    "make": "BMW",
+    "model": "i4",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 29579
+  },
+  {
+    "make": "BMW",
+    "model": "i7",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 30512
+  },
+  {
+    "make": "BMW",
+    "model": "750e",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 32327
+  },
+  {
+    "make": "BMW",
+    "model": "i5",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 32328
+  },
+  {
+    "make": "BMW",
+    "model": "550e",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 34628
+  },
+  {
+    "make": "BMW",
+    "model": "228",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 35528
+  },
+  {
+    "make": "BMW",
+    "model": "M235",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 36379
+  },
+  {
+    "make": "VOLVO",
+    "model": "S60",
+    "year": 2020,
+    "make_id": 485,
+    "model_id": 1959
+  },
+  {
+    "make": "VOLVO",
+    "model": "V60",
+    "year": 2020,
+    "make_id": 485,
+    "model_id": 1961
+  },
+  {
+    "make": "VOLVO",
+    "model": "S90",
+    "year": 2020,
+    "make_id": 485,
+    "model_id": 13798
+  },
+  {
+    "make": "VOLVO",
+    "model": "V90",
+    "year": 2020,
+    "make_id": 485,
+    "model_id": 13799
+  },
+  {
+    "make": "VOLVO",
+    "model": "S60",
+    "year": 2021,
+    "make_id": 485,
+    "model_id": 1959
+  },
+  {
+    "make": "VOLVO",
+    "model": "V60",
+    "year": 2021,
+    "make_id": 485,
+    "model_id": 1961
+  },
+  {
+    "make": "VOLVO",
+    "model": "S90",
+    "year": 2021,
+    "make_id": 485,
+    "model_id": 13798
+  },
+  {
+    "make": "VOLVO",
+    "model": "V90",
+    "year": 2021,
+    "make_id": 485,
+    "model_id": 13799
+  },
+  {
+    "make": "VOLVO",
+    "model": "S60",
+    "year": 2022,
+    "make_id": 485,
+    "model_id": 1959
+  },
+  {
+    "make": "VOLVO",
+    "model": "V60",
+    "year": 2022,
+    "make_id": 485,
+    "model_id": 1961
+  },
+  {
+    "make": "VOLVO",
+    "model": "XC60",
+    "year": 2022,
+    "make_id": 485,
+    "model_id": 1962
+  },
+  {
+    "make": "VOLVO",
+    "model": "S90",
+    "year": 2022,
+    "make_id": 485,
+    "model_id": 13798
+  },
+  {
+    "make": "VOLVO",
+    "model": "S60",
+    "year": 2023,
+    "make_id": 485,
+    "model_id": 1959
+  },
+  {
+    "make": "VOLVO",
+    "model": "V60",
+    "year": 2023,
+    "make_id": 485,
+    "model_id": 1961
+  },
+  {
+    "make": "VOLVO",
+    "model": "S90",
+    "year": 2023,
+    "make_id": 485,
+    "model_id": 13798
+  },
+  {
+    "make": "VOLVO",
+    "model": "S60",
+    "year": 2024,
+    "make_id": 485,
+    "model_id": 1959
+  },
+  {
+    "make": "VOLVO",
+    "model": "V60",
+    "year": 2024,
+    "make_id": 485,
+    "model_id": 1961
+  },
+  {
+    "make": "VOLVO",
+    "model": "S90",
+    "year": 2024,
+    "make_id": 485,
+    "model_id": 13798
+  },
+  {
+    "make": "VOLVO",
+    "model": "S60",
+    "year": 2025,
+    "make_id": 485,
+    "model_id": 1959
+  },
+  {
+    "make": "VOLVO",
+    "model": "V60",
+    "year": 2025,
+    "make_id": 485,
+    "model_id": 1961
+  },
+  {
+    "make": "VOLVO",
+    "model": "S90",
+    "year": 2025,
+    "make_id": 485,
+    "model_id": 13798
+  },
+  {
+    "make": "VOLVO",
+    "model": "S60",
+    "year": 2026,
+    "make_id": 485,
+    "model_id": 1959
+  },
+  {
+    "make": "VOLVO",
+    "model": "V60",
+    "year": 2026,
+    "make_id": 485,
+    "model_id": 1961
+  },
+  {
+    "make": "VOLVO",
+    "model": "S90",
+    "year": 2026,
+    "make_id": 485,
+    "model_id": 13798
+  },
+  {
+    "make": "LINCOLN",
+    "model": "MKZ",
+    "year": 2020,
+    "make_id": 464,
+    "model_id": 1790
+  },
+  {
+    "make": "LINCOLN",
+    "model": "Continental",
+    "year": 2020,
+    "make_id": 464,
+    "model_id": 5192
+  },
+  {
+    "make": "LINCOLN",
+    "model": "Continental",
+    "year": 2021,
+    "make_id": 464,
+    "model_id": 5192
+  },
+  {
+    "make": "LINCOLN",
+    "model": "Continental",
+    "year": 2022,
+    "make_id": 464,
+    "model_id": 5192
+  },
+  {
+    "make": "LINCOLN",
+    "model": "Continental",
+    "year": 2023,
+    "make_id": 464,
+    "model_id": 5192
+  },
+  {
+    "make": "LINCOLN",
+    "model": "Continental",
+    "year": 2024,
+    "make_id": 464,
+    "model_id": 5192
+  },
+  {
+    "make": "LINCOLN",
+    "model": "Continental",
+    "year": 2025,
+    "make_id": 464,
+    "model_id": 5192
+  },
+  {
+    "make": "LINCOLN",
+    "model": "Continental",
+    "year": 2026,
+    "make_id": 464,
+    "model_id": 5192
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage",
+    "year": 2020,
+    "make_id": 481,
+    "model_id": 2342
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Diamante",
+    "year": 2020,
+    "make_id": 481,
+    "model_id": 5425
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage G4",
+    "year": 2020,
+    "make_id": 481,
+    "model_id": 13842
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage",
+    "year": 2021,
+    "make_id": 481,
+    "model_id": 2342
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Diamante",
+    "year": 2021,
+    "make_id": 481,
+    "model_id": 5425
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage G4",
+    "year": 2021,
+    "make_id": 481,
+    "model_id": 13842
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage",
+    "year": 2022,
+    "make_id": 481,
+    "model_id": 2342
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Diamante",
+    "year": 2022,
+    "make_id": 481,
+    "model_id": 5425
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage G4",
+    "year": 2022,
+    "make_id": 481,
+    "model_id": 13842
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage",
+    "year": 2023,
+    "make_id": 481,
+    "model_id": 2342
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Diamante",
+    "year": 2023,
+    "make_id": 481,
+    "model_id": 5425
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage G4",
+    "year": 2023,
+    "make_id": 481,
+    "model_id": 13842
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage",
+    "year": 2024,
+    "make_id": 481,
+    "model_id": 2342
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Diamante",
+    "year": 2024,
+    "make_id": 481,
+    "model_id": 5425
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage G4",
+    "year": 2024,
+    "make_id": 481,
+    "model_id": 13842
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage",
+    "year": 2025,
+    "make_id": 481,
+    "model_id": 2342
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Diamante",
+    "year": 2025,
+    "make_id": 481,
+    "model_id": 5425
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage G4",
+    "year": 2025,
+    "make_id": 481,
+    "model_id": 13842
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage",
+    "year": 2026,
+    "make_id": 481,
+    "model_id": 2342
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Diamante",
+    "year": 2026,
+    "make_id": 481,
+    "model_id": 5425
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "Mirage G4",
+    "year": 2026,
+    "make_id": 481,
+    "model_id": 13842
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q50",
+    "year": 2020,
+    "make_id": 480,
+    "model_id": 1901
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q60",
+    "year": 2020,
+    "make_id": 480,
+    "model_id": 1902
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q70",
+    "year": 2020,
+    "make_id": 480,
+    "model_id": 1903
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q70L",
+    "year": 2020,
+    "make_id": 480,
+    "model_id": 2038
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q50",
+    "year": 2021,
+    "make_id": 480,
+    "model_id": 1901
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q60",
+    "year": 2021,
+    "make_id": 480,
+    "model_id": 1902
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q70",
+    "year": 2021,
+    "make_id": 480,
+    "model_id": 1903
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q70L",
+    "year": 2021,
+    "make_id": 480,
+    "model_id": 2038
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q50",
+    "year": 2022,
+    "make_id": 480,
+    "model_id": 1901
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q60",
+    "year": 2022,
+    "make_id": 480,
+    "model_id": 1902
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q70",
+    "year": 2022,
+    "make_id": 480,
+    "model_id": 1903
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q70L",
+    "year": 2022,
+    "make_id": 480,
+    "model_id": 2038
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q50",
+    "year": 2023,
+    "make_id": 480,
+    "model_id": 1901
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q50",
+    "year": 2024,
+    "make_id": 480,
+    "model_id": 1901
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q50",
+    "year": 2025,
+    "make_id": 480,
+    "model_id": 1901
+  },
+  {
+    "make": "INFINITI",
+    "model": "Q50",
+    "year": 2026,
+    "make_id": 480,
+    "model_id": 1901
+  },
+  {
+    "make": "BUICK",
+    "model": "Regal",
+    "year": 2020,
+    "make_id": 468,
+    "model_id": 1822
+  },
+  {
+    "make": "BUICK",
+    "model": "Regal TourX",
+    "year": 2020,
+    "make_id": 468,
+    "model_id": 17844
+  },
+  {
+    "make": "CADILLAC",
+    "model": "ELR",
+    "year": 2020,
+    "make_id": 469,
+    "model_id": 1826
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT6",
+    "year": 2020,
+    "make_id": 469,
+    "model_id": 10297
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT4",
+    "year": 2020,
+    "make_id": 469,
+    "model_id": 26602
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT5",
+    "year": 2020,
+    "make_id": 469,
+    "model_id": 26603
+  },
+  {
+    "make": "CADILLAC",
+    "model": "ELR",
+    "year": 2021,
+    "make_id": 469,
+    "model_id": 1826
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT4",
+    "year": 2021,
+    "make_id": 469,
+    "model_id": 26602
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT5",
+    "year": 2021,
+    "make_id": 469,
+    "model_id": 26603
+  },
+  {
+    "make": "CADILLAC",
+    "model": "ELR",
+    "year": 2022,
+    "make_id": 469,
+    "model_id": 1826
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT4",
+    "year": 2022,
+    "make_id": 469,
+    "model_id": 26602
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT5",
+    "year": 2022,
+    "make_id": 469,
+    "model_id": 26603
+  },
+  {
+    "make": "CADILLAC",
+    "model": "ELR",
+    "year": 2023,
+    "make_id": 469,
+    "model_id": 1826
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT4",
+    "year": 2023,
+    "make_id": 469,
+    "model_id": 26602
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT5",
+    "year": 2023,
+    "make_id": 469,
+    "model_id": 26603
+  },
+  {
+    "make": "CADILLAC",
+    "model": "ELR",
+    "year": 2024,
+    "make_id": 469,
+    "model_id": 1826
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT4",
+    "year": 2024,
+    "make_id": 469,
+    "model_id": 26602
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT5",
+    "year": 2024,
+    "make_id": 469,
+    "model_id": 26603
+  },
+  {
+    "make": "CADILLAC",
+    "model": "ELR",
+    "year": 2025,
+    "make_id": 469,
+    "model_id": 1826
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT4",
+    "year": 2025,
+    "make_id": 469,
+    "model_id": 26602
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT5",
+    "year": 2025,
+    "make_id": 469,
+    "model_id": 26603
+  },
+  {
+    "make": "CADILLAC",
+    "model": "Celestiq",
+    "year": 2025,
+    "make_id": 469,
+    "model_id": 34303
+  },
+  {
+    "make": "CADILLAC",
+    "model": "ELR",
+    "year": 2026,
+    "make_id": 469,
+    "model_id": 1826
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT4",
+    "year": 2026,
+    "make_id": 469,
+    "model_id": 26602
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT5",
+    "year": 2026,
+    "make_id": 469,
+    "model_id": 26603
+  },
+  {
+    "make": "CADILLAC",
+    "model": "Celestiq",
+    "year": 2026,
+    "make_id": 469,
+    "model_id": 34303
+  },
+  {
+    "make": "DODGE",
+    "model": "Challenger",
+    "year": 2020,
+    "make_id": 476,
+    "model_id": 1893
+  },
+  {
+    "make": "DODGE",
+    "model": "Charger",
+    "year": 2020,
+    "make_id": 476,
+    "model_id": 1895
+  },
+  {
+    "make": "DODGE",
+    "model": "Challenger",
+    "year": 2021,
+    "make_id": 476,
+    "model_id": 1893
+  },
+  {
+    "make": "DODGE",
+    "model": "Charger",
+    "year": 2021,
+    "make_id": 476,
+    "model_id": 1895
+  },
+  {
+    "make": "DODGE",
+    "model": "Challenger",
+    "year": 2022,
+    "make_id": 476,
+    "model_id": 1893
+  },
+  {
+    "make": "DODGE",
+    "model": "Charger",
+    "year": 2022,
+    "make_id": 476,
+    "model_id": 1895
+  },
+  {
+    "make": "DODGE",
+    "model": "Challenger",
+    "year": 2023,
+    "make_id": 476,
+    "model_id": 1893
+  },
+  {
+    "make": "DODGE",
+    "model": "Charger",
+    "year": 2023,
+    "make_id": 476,
+    "model_id": 1895
+  },
+  {
+    "make": "DODGE",
+    "model": "Challenger",
+    "year": 2024,
+    "make_id": 476,
+    "model_id": 1893
+  },
+  {
+    "make": "DODGE",
+    "model": "Charger",
+    "year": 2024,
+    "make_id": 476,
+    "model_id": 1895
+  },
+  {
+    "make": "DODGE",
+    "model": "Challenger",
+    "year": 2025,
+    "make_id": 476,
+    "model_id": 1893
+  },
+  {
+    "make": "DODGE",
+    "model": "Charger",
+    "year": 2025,
+    "make_id": 476,
+    "model_id": 1895
+  },
+  {
+    "make": "DODGE",
+    "model": "Challenger",
+    "year": 2026,
+    "make_id": 476,
+    "model_id": 1893
+  },
+  {
+    "make": "DODGE",
+    "model": "Charger",
+    "year": 2026,
+    "make_id": 476,
+    "model_id": 1895
+  },
+  {
+    "make": "MINI",
+    "model": "Clubman",
+    "year": 2020,
+    "make_id": 456,
+    "model_id": 1765
+  },
+  {
+    "make": "MINI",
+    "model": "Cooper Convertible",
+    "year": 2020,
+    "make_id": 456,
+    "model_id": 1767
+  },
+  {
+    "make": "MINI",
+    "model": "Hardtop",
+    "year": 2020,
+    "make_id": 456,
+    "model_id": 1862
+  },
+  {
+    "make": "MINI",
+    "model": "Clubman",
+    "year": 2021,
+    "make_id": 456,
+    "model_id": 1765
+  },
+  {
+    "make": "MINI",
+    "model": "Cooper Convertible",
+    "year": 2021,
+    "make_id": 456,
+    "model_id": 1767
+  },
+  {
+    "make": "MINI",
+    "model": "Hardtop",
+    "year": 2021,
+    "make_id": 456,
+    "model_id": 1862
+  },
+  {
+    "make": "MINI",
+    "model": "Clubman",
+    "year": 2022,
+    "make_id": 456,
+    "model_id": 1765
+  },
+  {
+    "make": "MINI",
+    "model": "Cooper Convertible",
+    "year": 2022,
+    "make_id": 456,
+    "model_id": 1767
+  },
+  {
+    "make": "MINI",
+    "model": "Hardtop",
+    "year": 2022,
+    "make_id": 456,
+    "model_id": 1862
+  },
+  {
+    "make": "MINI",
+    "model": "Clubman",
+    "year": 2023,
+    "make_id": 456,
+    "model_id": 1765
+  },
+  {
+    "make": "MINI",
+    "model": "Cooper Convertible",
+    "year": 2023,
+    "make_id": 456,
+    "model_id": 1767
+  },
+  {
+    "make": "MINI",
+    "model": "Hardtop",
+    "year": 2023,
+    "make_id": 456,
+    "model_id": 1862
+  },
+  {
+    "make": "MINI",
+    "model": "Clubman",
+    "year": 2024,
+    "make_id": 456,
+    "model_id": 1765
+  },
+  {
+    "make": "MINI",
+    "model": "Cooper Convertible",
+    "year": 2024,
+    "make_id": 456,
+    "model_id": 1767
+  },
+  {
+    "make": "MINI",
+    "model": "Hardtop",
+    "year": 2024,
+    "make_id": 456,
+    "model_id": 1862
+  },
+  {
+    "make": "MINI",
+    "model": "Cooper Convertible",
+    "year": 2025,
+    "make_id": 456,
+    "model_id": 1767
+  },
+  {
+    "make": "MINI",
+    "model": "Hardtop",
+    "year": 2025,
+    "make_id": 456,
+    "model_id": 1862
+  },
+  {
+    "make": "MINI",
+    "model": "Cooper Convertible",
+    "year": 2026,
+    "make_id": 456,
+    "model_id": 1767
+  },
+  {
+    "make": "MINI",
+    "model": "Hardtop",
+    "year": 2026,
+    "make_id": 456,
+    "model_id": 1862
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron",
+    "year": 2020,
+    "make_id": 454,
+    "model_id": 19517
+  },
+  {
+    "make": "BUGATTI",
+    "model": "EB110",
+    "year": 2020,
+    "make_id": 454,
+    "model_id": 23703
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Pur Sport",
+    "year": 2020,
+    "make_id": 454,
+    "model_id": 32270
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Supersport",
+    "year": 2020,
+    "make_id": 454,
+    "model_id": 32271
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron",
+    "year": 2021,
+    "make_id": 454,
+    "model_id": 19517
+  },
+  {
+    "make": "BUGATTI",
+    "model": "EB110",
+    "year": 2021,
+    "make_id": 454,
+    "model_id": 23703
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Pur Sport",
+    "year": 2021,
+    "make_id": 454,
+    "model_id": 32270
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Supersport",
+    "year": 2021,
+    "make_id": 454,
+    "model_id": 32271
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron",
+    "year": 2022,
+    "make_id": 454,
+    "model_id": 19517
+  },
+  {
+    "make": "BUGATTI",
+    "model": "EB110",
+    "year": 2022,
+    "make_id": 454,
+    "model_id": 23703
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Pur Sport",
+    "year": 2022,
+    "make_id": 454,
+    "model_id": 32270
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Supersport",
+    "year": 2022,
+    "make_id": 454,
+    "model_id": 32271
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron",
+    "year": 2023,
+    "make_id": 454,
+    "model_id": 19517
+  },
+  {
+    "make": "BUGATTI",
+    "model": "EB110",
+    "year": 2023,
+    "make_id": 454,
+    "model_id": 23703
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Pur Sport",
+    "year": 2023,
+    "make_id": 454,
+    "model_id": 32270
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Supersport",
+    "year": 2023,
+    "make_id": 454,
+    "model_id": 32271
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron",
+    "year": 2024,
+    "make_id": 454,
+    "model_id": 19517
+  },
+  {
+    "make": "BUGATTI",
+    "model": "EB110",
+    "year": 2024,
+    "make_id": 454,
+    "model_id": 23703
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Pur Sport",
+    "year": 2024,
+    "make_id": 454,
+    "model_id": 32270
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Chiron Supersport",
+    "year": 2024,
+    "make_id": 454,
+    "model_id": 32271
+  },
+  {
+    "make": "BUGATTI",
+    "model": "EB110",
+    "year": 2025,
+    "make_id": 454,
+    "model_id": 23703
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Mistral",
+    "year": 2025,
+    "make_id": 454,
+    "model_id": 35729
+  },
+  {
+    "make": "BUGATTI",
+    "model": "EB110",
+    "year": 2026,
+    "make_id": 454,
+    "model_id": 23703
+  },
+  {
+    "make": "BUGATTI",
+    "model": "Mistral",
+    "year": 2026,
+    "make_id": 454,
+    "model_id": 35729
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Veloster",
+    "year": 2020,
+    "make_id": 498,
+    "model_id": 2298
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Sonata",
+    "year": 2020,
+    "make_id": 498,
+    "model_id": 2459
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra",
+    "year": 2020,
+    "make_id": 498,
+    "model_id": 2735
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Accent",
+    "year": 2020,
+    "make_id": 498,
+    "model_id": 2773
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra GT",
+    "year": 2020,
+    "make_id": 498,
+    "model_id": 11447
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Ioniq",
+    "year": 2020,
+    "make_id": 498,
+    "model_id": 21961
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Venue",
+    "year": 2020,
+    "make_id": 498,
+    "model_id": 26441
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Veloster N",
+    "year": 2020,
+    "make_id": 498,
+    "model_id": 28077
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Veloster",
+    "year": 2021,
+    "make_id": 498,
+    "model_id": 2298
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Sonata",
+    "year": 2021,
+    "make_id": 498,
+    "model_id": 2459
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra",
+    "year": 2021,
+    "make_id": 498,
+    "model_id": 2735
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Accent",
+    "year": 2021,
+    "make_id": 498,
+    "model_id": 2773
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Ioniq",
+    "year": 2021,
+    "make_id": 498,
+    "model_id": 21961
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Venue",
+    "year": 2021,
+    "make_id": 498,
+    "model_id": 26441
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Veloster N",
+    "year": 2021,
+    "make_id": 498,
+    "model_id": 28077
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Sonata",
+    "year": 2022,
+    "make_id": 498,
+    "model_id": 2459
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra",
+    "year": 2022,
+    "make_id": 498,
+    "model_id": 2735
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Accent",
+    "year": 2022,
+    "make_id": 498,
+    "model_id": 2773
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Ioniq",
+    "year": 2022,
+    "make_id": 498,
+    "model_id": 21961
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Venue",
+    "year": 2022,
+    "make_id": 498,
+    "model_id": 26441
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Veloster N",
+    "year": 2022,
+    "make_id": 498,
+    "model_id": 28077
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra N",
+    "year": 2022,
+    "make_id": 498,
+    "model_id": 29258
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Sonata",
+    "year": 2023,
+    "make_id": 498,
+    "model_id": 2459
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra",
+    "year": 2023,
+    "make_id": 498,
+    "model_id": 2735
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Accent",
+    "year": 2023,
+    "make_id": 498,
+    "model_id": 2773
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Venue",
+    "year": 2023,
+    "make_id": 498,
+    "model_id": 26441
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra N",
+    "year": 2023,
+    "make_id": 498,
+    "model_id": 29258
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Ioniq 6",
+    "year": 2023,
+    "make_id": 498,
+    "model_id": 31360
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Sonata",
+    "year": 2024,
+    "make_id": 498,
+    "model_id": 2459
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra",
+    "year": 2024,
+    "make_id": 498,
+    "model_id": 2735
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Accent",
+    "year": 2024,
+    "make_id": 498,
+    "model_id": 2773
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Venue",
+    "year": 2024,
+    "make_id": 498,
+    "model_id": 26441
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra N",
+    "year": 2024,
+    "make_id": 498,
+    "model_id": 29258
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Ioniq 6",
+    "year": 2024,
+    "make_id": 498,
+    "model_id": 31360
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Sonata",
+    "year": 2025,
+    "make_id": 498,
+    "model_id": 2459
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra",
+    "year": 2025,
+    "make_id": 498,
+    "model_id": 2735
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Accent",
+    "year": 2025,
+    "make_id": 498,
+    "model_id": 2773
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Venue",
+    "year": 2025,
+    "make_id": 498,
+    "model_id": 26441
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra N",
+    "year": 2025,
+    "make_id": 498,
+    "model_id": 29258
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Ioniq 6",
+    "year": 2025,
+    "make_id": 498,
+    "model_id": 31360
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Sonata",
+    "year": 2026,
+    "make_id": 498,
+    "model_id": 2459
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra",
+    "year": 2026,
+    "make_id": 498,
+    "model_id": 2735
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Accent",
+    "year": 2026,
+    "make_id": 498,
+    "model_id": 2773
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Venue",
+    "year": 2026,
+    "make_id": 498,
+    "model_id": 26441
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Elantra N",
+    "year": 2026,
+    "make_id": 498,
+    "model_id": 29258
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Ioniq 6",
+    "year": 2026,
+    "make_id": 498,
+    "model_id": 31360
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "Ioniq 6 N",
+    "year": 2026,
+    "make_id": 498,
+    "model_id": 36896
+  },
+  {
+    "make": "LOTUS",
+    "model": "Evora",
+    "year": 2020,
+    "make_id": 466,
+    "model_id": 1795
+  },
+  {
+    "make": "LOTUS",
+    "model": "Evora",
+    "year": 2021,
+    "make_id": 466,
+    "model_id": 1795
+  },
+  {
+    "make": "LOTUS",
+    "model": "Evora",
+    "year": 2022,
+    "make_id": 466,
+    "model_id": 1795
+  },
+  {
+    "make": "LOTUS",
+    "model": "Evora",
+    "year": 2023,
+    "make_id": 466,
+    "model_id": 1795
+  },
+  {
+    "make": "LOTUS",
+    "model": "Evora",
+    "year": 2024,
+    "make_id": 466,
+    "model_id": 1795
+  },
+  {
+    "make": "LOTUS",
+    "model": "Emira",
+    "year": 2024,
+    "make_id": 466,
+    "model_id": 33271
+  },
+  {
+    "make": "LOTUS",
+    "model": "Evora",
+    "year": 2025,
+    "make_id": 466,
+    "model_id": 1795
+  },
+  {
+    "make": "LOTUS",
+    "model": "Emira",
+    "year": 2025,
+    "make_id": 466,
+    "model_id": 33271
+  },
+  {
+    "make": "LOTUS",
+    "model": "Evora",
+    "year": 2026,
+    "make_id": 466,
+    "model_id": 1795
+  },
+  {
+    "make": "LOTUS",
+    "model": "Emira",
+    "year": 2026,
+    "make_id": 466,
+    "model_id": 33271
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DBS",
+    "year": 2020,
+    "make_id": 440,
+    "model_id": 1686
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DB11",
+    "year": 2020,
+    "make_id": 440,
+    "model_id": 13751
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Vantage",
+    "year": 2020,
+    "make_id": 440,
+    "model_id": 14162
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DBS",
+    "year": 2021,
+    "make_id": 440,
+    "model_id": 1686
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DB11",
+    "year": 2021,
+    "make_id": 440,
+    "model_id": 13751
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Vantage",
+    "year": 2021,
+    "make_id": 440,
+    "model_id": 14162
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DBX",
+    "year": 2021,
+    "make_id": 440,
+    "model_id": 27591
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DBS",
+    "year": 2022,
+    "make_id": 440,
+    "model_id": 1686
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DB11",
+    "year": 2022,
+    "make_id": 440,
+    "model_id": 13751
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Vantage",
+    "year": 2022,
+    "make_id": 440,
+    "model_id": 14162
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DBS",
+    "year": 2023,
+    "make_id": 440,
+    "model_id": 1686
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DB11",
+    "year": 2023,
+    "make_id": 440,
+    "model_id": 13751
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Vantage",
+    "year": 2023,
+    "make_id": 440,
+    "model_id": 14162
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DBS",
+    "year": 2024,
+    "make_id": 440,
+    "model_id": 1686
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DB11",
+    "year": 2024,
+    "make_id": 440,
+    "model_id": 13751
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Vantage",
+    "year": 2024,
+    "make_id": 440,
+    "model_id": 14162
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DB12",
+    "year": 2024,
+    "make_id": 440,
+    "model_id": 32082
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Valour",
+    "year": 2024,
+    "make_id": 440,
+    "model_id": 33264
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Valiant",
+    "year": 2024,
+    "make_id": 440,
+    "model_id": 35216
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Vanquish",
+    "year": 2025,
+    "make_id": 440,
+    "model_id": 1701
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Vantage",
+    "year": 2025,
+    "make_id": 440,
+    "model_id": 14162
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DB12",
+    "year": 2025,
+    "make_id": 440,
+    "model_id": 32082
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Valour",
+    "year": 2025,
+    "make_id": 440,
+    "model_id": 33264
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Valiant",
+    "year": 2025,
+    "make_id": 440,
+    "model_id": 35216
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Vanquish",
+    "year": 2026,
+    "make_id": 440,
+    "model_id": 1701
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Vantage",
+    "year": 2026,
+    "make_id": 440,
+    "model_id": 14162
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "DB12",
+    "year": 2026,
+    "make_id": 440,
+    "model_id": 32082
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Valour",
+    "year": 2026,
+    "make_id": 440,
+    "model_id": 33264
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Valiant",
+    "year": 2026,
+    "make_id": 440,
+    "model_id": 35216
+  },
+  {
+    "make": "ASTON MARTIN",
+    "model": "Valhalla",
+    "year": 2026,
+    "make_id": 440,
+    "model_id": 36621
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-5",
+    "year": 2020,
+    "make_id": 473,
+    "model_id": 2072
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda3",
+    "year": 2020,
+    "make_id": 473,
+    "model_id": 2074
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda6",
+    "year": 2020,
+    "make_id": 473,
+    "model_id": 2078
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda2",
+    "year": 2020,
+    "make_id": 473,
+    "model_id": 2153
+  },
+  {
+    "make": "MAZDA",
+    "model": "CX-3",
+    "year": 2020,
+    "make_id": 473,
+    "model_id": 10202
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-5",
+    "year": 2021,
+    "make_id": 473,
+    "model_id": 2072
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda3",
+    "year": 2021,
+    "make_id": 473,
+    "model_id": 2074
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda6",
+    "year": 2021,
+    "make_id": 473,
+    "model_id": 2078
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda2",
+    "year": 2021,
+    "make_id": 473,
+    "model_id": 2153
+  },
+  {
+    "make": "MAZDA",
+    "model": "CX-3",
+    "year": 2021,
+    "make_id": 473,
+    "model_id": 10202
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-5",
+    "year": 2022,
+    "make_id": 473,
+    "model_id": 2072
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda3",
+    "year": 2022,
+    "make_id": 473,
+    "model_id": 2074
+  },
+  {
+    "make": "MAZDA",
+    "model": "CX-3",
+    "year": 2022,
+    "make_id": 473,
+    "model_id": 10202
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-30",
+    "year": 2022,
+    "make_id": 473,
+    "model_id": 29125
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-5",
+    "year": 2023,
+    "make_id": 473,
+    "model_id": 2072
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda3",
+    "year": 2023,
+    "make_id": 473,
+    "model_id": 2074
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-30",
+    "year": 2023,
+    "make_id": 473,
+    "model_id": 29125
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-5",
+    "year": 2024,
+    "make_id": 473,
+    "model_id": 2072
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda3",
+    "year": 2024,
+    "make_id": 473,
+    "model_id": 2074
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-30",
+    "year": 2024,
+    "make_id": 473,
+    "model_id": 29125
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-5",
+    "year": 2025,
+    "make_id": 473,
+    "model_id": 2072
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda3",
+    "year": 2025,
+    "make_id": 473,
+    "model_id": 2074
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-30",
+    "year": 2025,
+    "make_id": 473,
+    "model_id": 29125
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-5",
+    "year": 2026,
+    "make_id": 473,
+    "model_id": 2072
+  },
+  {
+    "make": "MAZDA",
+    "model": "Mazda3",
+    "year": 2026,
+    "make_id": 473,
+    "model_id": 2074
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-30",
+    "year": 2026,
+    "make_id": 473,
+    "model_id": 29125
+  },
+  {
+    "make": "ALFA ROMEO",
+    "model": "4C",
+    "year": 2020,
+    "make_id": 493,
+    "model_id": 2035
+  },
+  {
+    "make": "ALFA ROMEO",
+    "model": "Giulia (952)",
+    "year": 2020,
+    "make_id": 493,
+    "model_id": 10326
+  },
+  {
+    "make": "ALFA ROMEO",
+    "model": "Giulia (952)",
+    "year": 2021,
+    "make_id": 493,
+    "model_id": 10326
+  },
+  {
+    "make": "ALFA ROMEO",
+    "model": "Giulia (952)",
+    "year": 2022,
+    "make_id": 493,
+    "model_id": 10326
+  },
+  {
+    "make": "ALFA ROMEO",
+    "model": "Giulia (952)",
+    "year": 2023,
+    "make_id": 493,
+    "model_id": 10326
+  },
+  {
+    "make": "ALFA ROMEO",
+    "model": "Giulia (952)",
+    "year": 2024,
+    "make_id": 493,
+    "model_id": 10326
+  },
+  {
+    "make": "ALFA ROMEO",
+    "model": "Tonale",
+    "year": 2024,
+    "make_id": 493,
+    "model_id": 31666
+  },
+  {
+    "make": "ALFA ROMEO",
+    "model": "Giulia (952)",
+    "year": 2025,
+    "make_id": 493,
+    "model_id": 10326
+  },
+  {
+    "make": "ALFA ROMEO",
+    "model": "Giulia (952)",
+    "year": 2026,
+    "make_id": 493,
+    "model_id": 10326
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tacoma",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2223
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tundra",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2467
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Land Cruiser",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2211
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Highlander",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "4Runner",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2216
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2217
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sienna",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2468
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sequoia",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 2827
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Venza",
+    "year": 2020,
+    "make_id": 448,
+    "model_id": 3005
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tacoma",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2223
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tundra",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2467
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Land Cruiser",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2211
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Highlander",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "4Runner",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2216
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2217
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sienna",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2468
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sequoia",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 2827
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Venza",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 3005
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4 Prime (PHEV)",
+    "year": 2021,
+    "make_id": 448,
+    "model_id": 28070
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tacoma",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2223
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tundra",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2467
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Land Cruiser",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2211
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Highlander",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "4Runner",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2216
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2217
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sienna",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2468
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sequoia",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 2827
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Venza",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 3005
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4 Prime (PHEV)",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 28070
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla Cross",
+    "year": 2022,
+    "make_id": 448,
+    "model_id": 29274
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tacoma",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2223
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tundra",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2467
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Land Cruiser",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2211
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Highlander",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "4Runner",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2216
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2217
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sienna",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2468
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sequoia",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 2827
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Venza",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 3005
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4 Prime (PHEV)",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 28070
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla Cross",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 29274
+  },
+  {
+    "make": "TOYOTA",
+    "model": "bZ4X",
+    "year": 2023,
+    "make_id": 448,
+    "model_id": 30041
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tacoma",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2223
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tundra",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2467
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Land Cruiser",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2211
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Highlander",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "4Runner",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2216
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2217
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sienna",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2468
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sequoia",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 2827
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Venza",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 3005
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4 Prime (PHEV)",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 28070
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla Cross",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 29274
+  },
+  {
+    "make": "TOYOTA",
+    "model": "bZ4X",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 30041
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Grand Highlander",
+    "year": 2024,
+    "make_id": 448,
+    "model_id": 32304
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tacoma",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2223
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tundra",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2467
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Land Cruiser",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2211
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Highlander",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "4Runner",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2216
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2217
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sienna",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2468
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sequoia",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 2827
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Venza",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 3005
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4 Prime (PHEV)",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 28070
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla Cross",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 29274
+  },
+  {
+    "make": "TOYOTA",
+    "model": "bZ4X",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 30041
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Grand Highlander",
+    "year": 2025,
+    "make_id": 448,
+    "model_id": 32304
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tacoma",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2223
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Tundra",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2467
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Land Cruiser",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2211
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Highlander",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "4Runner",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2216
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2217
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sienna",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2468
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Sequoia",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 2827
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Venza",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 3005
+  },
+  {
+    "make": "TOYOTA",
+    "model": "C-HR",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 17213
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4 Prime (PHEV)",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 28070
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Corolla Cross",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 29274
+  },
+  {
+    "make": "TOYOTA",
+    "model": "Grand Highlander",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 32304
+  },
+  {
+    "make": "TOYOTA",
+    "model": "bZ",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 37150
+  },
+  {
+    "make": "TOYOTA",
+    "model": "bZ Woodland",
+    "year": 2026,
+    "make_id": 448,
+    "model_id": 37355
+  },
+  {
+    "make": "HONDA",
+    "model": "Ridgeline",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 1866
+  },
+  {
+    "make": "HONDA",
+    "model": "Pilot",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 1864
+  },
+  {
+    "make": "HONDA",
+    "model": "CR-V",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 1865
+  },
+  {
+    "make": "HONDA",
+    "model": "Odyssey",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 1869
+  },
+  {
+    "make": "HONDA",
+    "model": "Passport",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 5959
+  },
+  {
+    "make": "HONDA",
+    "model": "HR-V",
+    "year": 2020,
+    "make_id": 474,
+    "model_id": 9212
+  },
+  {
+    "make": "HONDA",
+    "model": "Ridgeline",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 1866
+  },
+  {
+    "make": "HONDA",
+    "model": "Pilot",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 1864
+  },
+  {
+    "make": "HONDA",
+    "model": "CR-V",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 1865
+  },
+  {
+    "make": "HONDA",
+    "model": "Odyssey",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 1869
+  },
+  {
+    "make": "HONDA",
+    "model": "Passport",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 5959
+  },
+  {
+    "make": "HONDA",
+    "model": "HR-V",
+    "year": 2021,
+    "make_id": 474,
+    "model_id": 9212
+  },
+  {
+    "make": "HONDA",
+    "model": "Ridgeline",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 1866
+  },
+  {
+    "make": "HONDA",
+    "model": "Pilot",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 1864
+  },
+  {
+    "make": "HONDA",
+    "model": "CR-V",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 1865
+  },
+  {
+    "make": "HONDA",
+    "model": "Odyssey",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 1869
+  },
+  {
+    "make": "HONDA",
+    "model": "Passport",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 5959
+  },
+  {
+    "make": "HONDA",
+    "model": "HR-V",
+    "year": 2022,
+    "make_id": 474,
+    "model_id": 9212
+  },
+  {
+    "make": "HONDA",
+    "model": "Ridgeline",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 1866
+  },
+  {
+    "make": "HONDA",
+    "model": "Pilot",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 1864
+  },
+  {
+    "make": "HONDA",
+    "model": "CR-V",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 1865
+  },
+  {
+    "make": "HONDA",
+    "model": "Odyssey",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 1869
+  },
+  {
+    "make": "HONDA",
+    "model": "Passport",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 5959
+  },
+  {
+    "make": "HONDA",
+    "model": "HR-V",
+    "year": 2023,
+    "make_id": 474,
+    "model_id": 9212
+  },
+  {
+    "make": "HONDA",
+    "model": "Ridgeline",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 1866
+  },
+  {
+    "make": "HONDA",
+    "model": "Pilot",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 1864
+  },
+  {
+    "make": "HONDA",
+    "model": "CR-V",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 1865
+  },
+  {
+    "make": "HONDA",
+    "model": "Odyssey",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 1869
+  },
+  {
+    "make": "HONDA",
+    "model": "Passport",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 5959
+  },
+  {
+    "make": "HONDA",
+    "model": "HR-V",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 9212
+  },
+  {
+    "make": "HONDA",
+    "model": "Prologue",
+    "year": 2024,
+    "make_id": 474,
+    "model_id": 33174
+  },
+  {
+    "make": "HONDA",
+    "model": "Ridgeline",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 1866
+  },
+  {
+    "make": "HONDA",
+    "model": "Pilot",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 1864
+  },
+  {
+    "make": "HONDA",
+    "model": "CR-V",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 1865
+  },
+  {
+    "make": "HONDA",
+    "model": "Odyssey",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 1869
+  },
+  {
+    "make": "HONDA",
+    "model": "Passport",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 5959
+  },
+  {
+    "make": "HONDA",
+    "model": "HR-V",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 9212
+  },
+  {
+    "make": "HONDA",
+    "model": "Prologue",
+    "year": 2025,
+    "make_id": 474,
+    "model_id": 33174
+  },
+  {
+    "make": "HONDA",
+    "model": "Ridgeline",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 1866
+  },
+  {
+    "make": "HONDA",
+    "model": "Pilot",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 1864
+  },
+  {
+    "make": "HONDA",
+    "model": "CR-V",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 1865
+  },
+  {
+    "make": "HONDA",
+    "model": "Odyssey",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 1869
+  },
+  {
+    "make": "HONDA",
+    "model": "Passport",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 5959
+  },
+  {
+    "make": "HONDA",
+    "model": "HR-V",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 9212
+  },
+  {
+    "make": "HONDA",
+    "model": "Prologue",
+    "year": 2026,
+    "make_id": 474,
+    "model_id": 33174
+  },
+  {
+    "make": "FORD",
+    "model": "F-150",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1801
+  },
+  {
+    "make": "FORD",
+    "model": "Ranger",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1803
+  },
+  {
+    "make": "FORD",
+    "model": "F-250",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1805
+  },
+  {
+    "make": "FORD",
+    "model": "F-350",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1806
+  },
+  {
+    "make": "FORD",
+    "model": "F-450",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1807
+  },
+  {
+    "make": "FORD",
+    "model": "F-550",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1808
+  },
+  {
+    "make": "FORD",
+    "model": "Transit Connect",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1811
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "F-600",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 13979
+  },
+  {
+    "make": "FORD",
+    "model": "Edge",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1797
+  },
+  {
+    "make": "FORD",
+    "model": "Escape",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1798
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1799
+  },
+  {
+    "make": "FORD",
+    "model": "Explorer",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1800
+  },
+  {
+    "make": "FORD",
+    "model": "Flex",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1802
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition MAX",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 1820
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "Ecosport",
+    "year": 2020,
+    "make_id": 460,
+    "model_id": 17774
+  },
+  {
+    "make": "FORD",
+    "model": "F-150",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1801
+  },
+  {
+    "make": "FORD",
+    "model": "Ranger",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1803
+  },
+  {
+    "make": "FORD",
+    "model": "F-250",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1805
+  },
+  {
+    "make": "FORD",
+    "model": "F-350",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1806
+  },
+  {
+    "make": "FORD",
+    "model": "F-450",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1807
+  },
+  {
+    "make": "FORD",
+    "model": "F-550",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1808
+  },
+  {
+    "make": "FORD",
+    "model": "Transit Connect",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1811
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "F-600",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 13979
+  },
+  {
+    "make": "FORD",
+    "model": "Edge",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1797
+  },
+  {
+    "make": "FORD",
+    "model": "Escape",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1798
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1799
+  },
+  {
+    "make": "FORD",
+    "model": "Explorer",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1800
+  },
+  {
+    "make": "FORD",
+    "model": "Flex",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1802
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition MAX",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 1820
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 6825
+  },
+  {
+    "make": "FORD",
+    "model": "Ecosport",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 17774
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco Sport",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 27411
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang Mach-E",
+    "year": 2021,
+    "make_id": 460,
+    "model_id": 27440
+  },
+  {
+    "make": "FORD",
+    "model": "F-150",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1801
+  },
+  {
+    "make": "FORD",
+    "model": "Ranger",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1803
+  },
+  {
+    "make": "FORD",
+    "model": "F-250",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1805
+  },
+  {
+    "make": "FORD",
+    "model": "F-350",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1806
+  },
+  {
+    "make": "FORD",
+    "model": "F-450",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1807
+  },
+  {
+    "make": "FORD",
+    "model": "F-550",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1808
+  },
+  {
+    "make": "FORD",
+    "model": "Transit Connect",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1811
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "F-600",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 13979
+  },
+  {
+    "make": "FORD",
+    "model": "Maverick",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 28967
+  },
+  {
+    "make": "FORD",
+    "model": "Edge",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1797
+  },
+  {
+    "make": "FORD",
+    "model": "Escape",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1798
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1799
+  },
+  {
+    "make": "FORD",
+    "model": "Explorer",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1800
+  },
+  {
+    "make": "FORD",
+    "model": "Flex",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1802
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition MAX",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 1820
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 6825
+  },
+  {
+    "make": "FORD",
+    "model": "Ecosport",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 17774
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco Sport",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 27411
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang Mach-E",
+    "year": 2022,
+    "make_id": 460,
+    "model_id": 27440
+  },
+  {
+    "make": "FORD",
+    "model": "F-150",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1801
+  },
+  {
+    "make": "FORD",
+    "model": "Ranger",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1803
+  },
+  {
+    "make": "FORD",
+    "model": "F-250",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1805
+  },
+  {
+    "make": "FORD",
+    "model": "F-350",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1806
+  },
+  {
+    "make": "FORD",
+    "model": "F-450",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1807
+  },
+  {
+    "make": "FORD",
+    "model": "F-550",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1808
+  },
+  {
+    "make": "FORD",
+    "model": "Transit Connect",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1811
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "F-600",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 13979
+  },
+  {
+    "make": "FORD",
+    "model": "Maverick",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 28967
+  },
+  {
+    "make": "FORD",
+    "model": "Edge",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1797
+  },
+  {
+    "make": "FORD",
+    "model": "Escape",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1798
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1799
+  },
+  {
+    "make": "FORD",
+    "model": "Explorer",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1800
+  },
+  {
+    "make": "FORD",
+    "model": "Flex",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1802
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition MAX",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 1820
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 6825
+  },
+  {
+    "make": "FORD",
+    "model": "Ecosport",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 17774
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco Sport",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 27411
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang Mach-E",
+    "year": 2023,
+    "make_id": 460,
+    "model_id": 27440
+  },
+  {
+    "make": "FORD",
+    "model": "F-150",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1801
+  },
+  {
+    "make": "FORD",
+    "model": "Ranger",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1803
+  },
+  {
+    "make": "FORD",
+    "model": "F-250",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1805
+  },
+  {
+    "make": "FORD",
+    "model": "F-350",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1806
+  },
+  {
+    "make": "FORD",
+    "model": "F-450",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1807
+  },
+  {
+    "make": "FORD",
+    "model": "F-550",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1808
+  },
+  {
+    "make": "FORD",
+    "model": "Transit Connect",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1811
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "F-600",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 13979
+  },
+  {
+    "make": "FORD",
+    "model": "Maverick",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 28967
+  },
+  {
+    "make": "FORD",
+    "model": "Edge",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1797
+  },
+  {
+    "make": "FORD",
+    "model": "Escape",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1798
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1799
+  },
+  {
+    "make": "FORD",
+    "model": "Explorer",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1800
+  },
+  {
+    "make": "FORD",
+    "model": "Flex",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1802
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition MAX",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 1820
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 6825
+  },
+  {
+    "make": "FORD",
+    "model": "Ecosport",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 17774
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco Sport",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 27411
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang Mach-E",
+    "year": 2024,
+    "make_id": 460,
+    "model_id": 27440
+  },
+  {
+    "make": "FORD",
+    "model": "F-150",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1801
+  },
+  {
+    "make": "FORD",
+    "model": "Ranger",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1803
+  },
+  {
+    "make": "FORD",
+    "model": "F-250",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1805
+  },
+  {
+    "make": "FORD",
+    "model": "F-350",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1806
+  },
+  {
+    "make": "FORD",
+    "model": "F-450",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1807
+  },
+  {
+    "make": "FORD",
+    "model": "F-550",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1808
+  },
+  {
+    "make": "FORD",
+    "model": "Transit Connect",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1811
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "F-600",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 13979
+  },
+  {
+    "make": "FORD",
+    "model": "Maverick",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 28967
+  },
+  {
+    "make": "FORD",
+    "model": "Edge",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1797
+  },
+  {
+    "make": "FORD",
+    "model": "Escape",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1798
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1799
+  },
+  {
+    "make": "FORD",
+    "model": "Explorer",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1800
+  },
+  {
+    "make": "FORD",
+    "model": "Flex",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1802
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition MAX",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 1820
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 6825
+  },
+  {
+    "make": "FORD",
+    "model": "Ecosport",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 17774
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco Sport",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 27411
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang Mach-E",
+    "year": 2025,
+    "make_id": 460,
+    "model_id": 27440
+  },
+  {
+    "make": "FORD",
+    "model": "F-150",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1801
+  },
+  {
+    "make": "FORD",
+    "model": "Ranger",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1803
+  },
+  {
+    "make": "FORD",
+    "model": "F-250",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1805
+  },
+  {
+    "make": "FORD",
+    "model": "F-350",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1806
+  },
+  {
+    "make": "FORD",
+    "model": "F-450",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1807
+  },
+  {
+    "make": "FORD",
+    "model": "F-550",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1808
+  },
+  {
+    "make": "FORD",
+    "model": "Transit Connect",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1811
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "F-600",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 13979
+  },
+  {
+    "make": "FORD",
+    "model": "Maverick",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 28967
+  },
+  {
+    "make": "FORD",
+    "model": "Edge",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1797
+  },
+  {
+    "make": "FORD",
+    "model": "Escape",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1798
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1799
+  },
+  {
+    "make": "FORD",
+    "model": "Explorer",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1800
+  },
+  {
+    "make": "FORD",
+    "model": "Flex",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1802
+  },
+  {
+    "make": "FORD",
+    "model": "Expedition MAX",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 1820
+  },
+  {
+    "make": "FORD",
+    "model": "Transit",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 3608
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 6825
+  },
+  {
+    "make": "FORD",
+    "model": "Ecosport",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 17774
+  },
+  {
+    "make": "FORD",
+    "model": "Bronco Sport",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 27411
+  },
+  {
+    "make": "FORD",
+    "model": "Mustang Mach-E",
+    "year": 2026,
+    "make_id": 460,
+    "model_id": 27440
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Express",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1848
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1850
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Colorado",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 4086
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LD",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 25279
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Captiva Sport",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1846
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Equinox",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1847
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Express",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1848
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Orlando",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1849
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1851
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Tahoe",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1852
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1853
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Tracker",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 1854
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trax",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 10988
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Blazer",
+    "year": 2020,
+    "make_id": 467,
+    "model_id": 11502
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Express",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1848
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1850
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Colorado",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 4086
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LD",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 25279
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Captiva Sport",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1846
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Equinox",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1847
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Orlando",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1849
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1851
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Tahoe",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1852
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 1853
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trailblazer",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 4548
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trax",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 10988
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Blazer",
+    "year": 2021,
+    "make_id": 467,
+    "model_id": 11502
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Express",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1848
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1850
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Colorado",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 4086
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado HD",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 24906
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LD",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 25279
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LTD",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 29076
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Captiva Sport",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1846
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Equinox",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1847
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Orlando",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1849
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1851
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Tahoe",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1852
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 1853
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trailblazer",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 4548
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trax",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 10988
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Blazer",
+    "year": 2022,
+    "make_id": 467,
+    "model_id": 11502
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Express",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1848
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1850
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Colorado",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 4086
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado HD",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 24906
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LD",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 25279
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LTD",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 29076
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Captiva Sport",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1846
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Equinox",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1847
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Orlando",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1849
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1851
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Tahoe",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1852
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 1853
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trailblazer",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 4548
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trax",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 10988
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Blazer",
+    "year": 2023,
+    "make_id": 467,
+    "model_id": 11502
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Express",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1848
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1850
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Colorado",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 4086
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado HD",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 24906
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LD",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 25279
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LTD",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 29076
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Captiva Sport",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1846
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Equinox",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1847
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Orlando",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1849
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1851
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Tahoe",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1852
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 1853
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trailblazer",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 4548
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trax",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 10988
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Blazer",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 11502
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse Limited",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 33684
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban HD",
+    "year": 2024,
+    "make_id": 467,
+    "model_id": 35053
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Express",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1848
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1850
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Colorado",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 4086
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado HD",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 24906
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LD",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 25279
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LTD",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 29076
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "BrightDrop",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 34740
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Captiva Sport",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1846
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Equinox",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1847
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Orlando",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1849
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1851
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Tahoe",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1852
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 1853
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trailblazer",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 4548
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trax",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 10988
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Blazer",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 11502
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse Limited",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 33684
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban HD",
+    "year": 2025,
+    "make_id": 467,
+    "model_id": 35053
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Express",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1848
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1850
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Colorado",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 4086
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado HD",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 24906
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LD",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 25279
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Silverado LTD",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 29076
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "BrightDrop",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 34740
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Captiva Sport",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1846
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Equinox",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1847
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Orlando",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1849
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1851
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Tahoe",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1852
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 1853
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trailblazer",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 4548
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Trax",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 10988
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Blazer",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 11502
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Traverse Limited",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 33684
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "Suburban HD",
+    "year": 2026,
+    "make_id": 467,
+    "model_id": 35053
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Tiguan",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 8151
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 17618
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas Cross Sport",
+    "year": 2020,
+    "make_id": 482,
+    "model_id": 27124
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Tiguan",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 8151
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 17618
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas Cross Sport",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 27124
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "ID.4",
+    "year": 2021,
+    "make_id": 482,
+    "model_id": 28219
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Tiguan",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 8151
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 17618
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas Cross Sport",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 27124
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "ID.4",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 28219
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Taos",
+    "year": 2022,
+    "make_id": 482,
+    "model_id": 28652
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Tiguan",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 8151
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 17618
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas Cross Sport",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 27124
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "ID.4",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 28219
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Taos",
+    "year": 2023,
+    "make_id": 482,
+    "model_id": 28652
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Tiguan",
+    "year": 2024,
+    "make_id": 482,
+    "model_id": 8151
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas",
+    "year": 2024,
+    "make_id": 482,
+    "model_id": 17618
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas Cross Sport",
+    "year": 2024,
+    "make_id": 482,
+    "model_id": 27124
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "ID.4",
+    "year": 2024,
+    "make_id": 482,
+    "model_id": 28219
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Taos",
+    "year": 2024,
+    "make_id": 482,
+    "model_id": 28652
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Tiguan",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 8151
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 17618
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas Cross Sport",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 27124
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "ID.4",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 28219
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Taos",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 28652
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "ID. Buzz",
+    "year": 2025,
+    "make_id": 482,
+    "model_id": 35143
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Tiguan",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 8151
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 17618
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Atlas Cross Sport",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 27124
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "ID.4",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 28219
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "Taos",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 28652
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "ID. Buzz",
+    "year": 2026,
+    "make_id": 482,
+    "model_id": 35143
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1013",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1113",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1116",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1316",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1418",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1117",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1317",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14088
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1419",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14089
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1419",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14090
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LPS1525",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14091
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1219",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14092
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1319",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14093
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLA-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "G-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2131
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLK-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 2132
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLC-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 5885
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLE-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 5886
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLS-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 14005
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLB-Class",
+    "year": 2020,
+    "make_id": 449,
+    "model_id": 26498
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1013",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1113",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1116",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1316",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1418",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1117",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1317",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14088
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1419",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14089
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1419",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14090
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LPS1525",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14091
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1219",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14092
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1319",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14093
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLA-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "G-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 2131
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLC-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 5885
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLE-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 5886
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLS-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 14005
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLB-Class",
+    "year": 2021,
+    "make_id": 449,
+    "model_id": 26498
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1013",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1113",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1116",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1316",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1418",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1117",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1317",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14088
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1419",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14089
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1419",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14090
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LPS1525",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14091
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1219",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14092
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1319",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14093
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLA-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "G-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 2131
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLC-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 5885
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLE-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 5886
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLS-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 14005
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLB-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 26498
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQB-Class",
+    "year": 2022,
+    "make_id": 449,
+    "model_id": 30230
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1013",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1113",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1116",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1316",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1418",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1117",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1317",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14088
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1419",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14089
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1419",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14090
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LPS1525",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14091
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1219",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14092
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1319",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14093
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLA-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 2084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "G-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 2131
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLC-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 5885
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLE-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 5886
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLS-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 14005
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLB-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 26498
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQB-Class",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 30230
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-Class SUV",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 30265
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-Class SUV",
+    "year": 2023,
+    "make_id": 449,
+    "model_id": 31097
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1013",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1113",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1116",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1316",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1418",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1117",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1317",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14088
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1419",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14089
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1419",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14090
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LPS1525",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14091
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1219",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14092
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1319",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14093
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "eSprinter",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 33099
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLA-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 2084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "G-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 2131
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLC-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 5885
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLE-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 5886
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLS-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 14005
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLB-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 26498
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQB-Class",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 30230
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-Class SUV",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 30265
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-Class SUV",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 31097
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "eSprinter",
+    "year": 2024,
+    "make_id": 449,
+    "model_id": 33099
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1013",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1113",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1116",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1316",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1418",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1117",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1317",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14088
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1419",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14089
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1419",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14090
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LPS1525",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14091
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1219",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14092
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1319",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14093
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "eSprinter",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 33099
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLA-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 2084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "G-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 2131
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLC-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 5885
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLE-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 5886
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLS-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 14005
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLB-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 26498
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQB-Class",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 30230
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-Class SUV",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 30265
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-Class SUV",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 31097
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "eSprinter",
+    "year": 2025,
+    "make_id": 449,
+    "model_id": 33099
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1013",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14081
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1113",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14082
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1116",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14083
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1316",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1418",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1117",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14087
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1317",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14088
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1419",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14089
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1419",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14090
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LPS1525",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14091
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "LP1219",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14092
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "L1319",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14093
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "eSprinter",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 33099
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Sprinter",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 1703
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLA-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 2084
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 2085
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "G-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 2131
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLC-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 5885
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLE-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 5886
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "Metris",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 11451
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLS-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 14005
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLB-Class",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 26498
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-Class SUV",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 30265
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-Class SUV",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 31097
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "eSprinter",
+    "year": 2026,
+    "make_id": 449,
+    "model_id": 33099
+  },
+  {
+    "make": "TESLA",
+    "model": "Model X",
+    "year": 2022,
+    "make_id": 441,
+    "model_id": 10199
+  },
+  {
+    "make": "TESLA",
+    "model": "Model Y",
+    "year": 2022,
+    "make_id": 441,
+    "model_id": 27027
+  },
+  {
+    "make": "TESLA",
+    "model": "Semi",
+    "year": 2023,
+    "make_id": 441,
+    "model_id": 30834
+  },
+  {
+    "make": "TESLA",
+    "model": "Model X",
+    "year": 2023,
+    "make_id": 441,
+    "model_id": 10199
+  },
+  {
+    "make": "TESLA",
+    "model": "Model Y",
+    "year": 2023,
+    "make_id": 441,
+    "model_id": 27027
+  },
+  {
+    "make": "TESLA",
+    "model": "Semi",
+    "year": 2024,
+    "make_id": 441,
+    "model_id": 30834
+  },
+  {
+    "make": "TESLA",
+    "model": "Cybertruck",
+    "year": 2024,
+    "make_id": 441,
+    "model_id": 33135
+  },
+  {
+    "make": "TESLA",
+    "model": "Model X",
+    "year": 2024,
+    "make_id": 441,
+    "model_id": 10199
+  },
+  {
+    "make": "TESLA",
+    "model": "Model Y",
+    "year": 2024,
+    "make_id": 441,
+    "model_id": 27027
+  },
+  {
+    "make": "TESLA",
+    "model": "Semi",
+    "year": 2025,
+    "make_id": 441,
+    "model_id": 30834
+  },
+  {
+    "make": "TESLA",
+    "model": "Cybertruck",
+    "year": 2025,
+    "make_id": 441,
+    "model_id": 33135
+  },
+  {
+    "make": "TESLA",
+    "model": "Model X",
+    "year": 2025,
+    "make_id": 441,
+    "model_id": 10199
+  },
+  {
+    "make": "TESLA",
+    "model": "Model Y",
+    "year": 2025,
+    "make_id": 441,
+    "model_id": 27027
+  },
+  {
+    "make": "TESLA",
+    "model": "Cybertruck",
+    "year": 2026,
+    "make_id": 441,
+    "model_id": 33135
+  },
+  {
+    "make": "TESLA",
+    "model": "Model X",
+    "year": 2026,
+    "make_id": 441,
+    "model_id": 10199
+  },
+  {
+    "make": "TESLA",
+    "model": "Model Y",
+    "year": 2026,
+    "make_id": 441,
+    "model_id": 27027
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Pacifica",
+    "year": 2020,
+    "make_id": 477,
+    "model_id": 3628
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Voyager",
+    "year": 2020,
+    "make_id": 477,
+    "model_id": 15131
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Pacifica",
+    "year": 2021,
+    "make_id": 477,
+    "model_id": 3628
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Voyager",
+    "year": 2021,
+    "make_id": 477,
+    "model_id": 15131
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Grand Caravan",
+    "year": 2021,
+    "make_id": 477,
+    "model_id": 27830
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Pacifica",
+    "year": 2022,
+    "make_id": 477,
+    "model_id": 3628
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Voyager",
+    "year": 2022,
+    "make_id": 477,
+    "model_id": 15131
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Grand Caravan",
+    "year": 2022,
+    "make_id": 477,
+    "model_id": 27830
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Pacifica",
+    "year": 2023,
+    "make_id": 477,
+    "model_id": 3628
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Voyager",
+    "year": 2023,
+    "make_id": 477,
+    "model_id": 15131
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Grand Caravan",
+    "year": 2023,
+    "make_id": 477,
+    "model_id": 27830
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Pacifica",
+    "year": 2024,
+    "make_id": 477,
+    "model_id": 3628
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Voyager",
+    "year": 2024,
+    "make_id": 477,
+    "model_id": 15131
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Grand Caravan",
+    "year": 2024,
+    "make_id": 477,
+    "model_id": 27830
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Pacifica",
+    "year": 2025,
+    "make_id": 477,
+    "model_id": 3628
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Voyager",
+    "year": 2025,
+    "make_id": 477,
+    "model_id": 15131
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Grand Caravan",
+    "year": 2025,
+    "make_id": 477,
+    "model_id": 27830
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Pacifica",
+    "year": 2026,
+    "make_id": 477,
+    "model_id": 3628
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Voyager",
+    "year": 2026,
+    "make_id": 477,
+    "model_id": 15131
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "Grand Caravan",
+    "year": 2026,
+    "make_id": 477,
+    "model_id": 27830
+  },
+  {
+    "make": "BMW",
+    "model": "X6",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 1714
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 1717
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 1719
+  },
+  {
+    "make": "BMW",
+    "model": "X1",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 2300
+  },
+  {
+    "make": "BMW",
+    "model": "X4",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 5992
+  },
+  {
+    "make": "BMW",
+    "model": "X2",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 24940
+  },
+  {
+    "make": "BMW",
+    "model": "X7",
+    "year": 2020,
+    "make_id": 452,
+    "model_id": 25884
+  },
+  {
+    "make": "BMW",
+    "model": "X6",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 1714
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 1717
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 1719
+  },
+  {
+    "make": "BMW",
+    "model": "X1",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 2300
+  },
+  {
+    "make": "BMW",
+    "model": "X4",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 5992
+  },
+  {
+    "make": "BMW",
+    "model": "X2",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 24940
+  },
+  {
+    "make": "BMW",
+    "model": "X7",
+    "year": 2021,
+    "make_id": 452,
+    "model_id": 25884
+  },
+  {
+    "make": "BMW",
+    "model": "X6",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 1714
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 1717
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 1719
+  },
+  {
+    "make": "BMW",
+    "model": "X1",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 2300
+  },
+  {
+    "make": "BMW",
+    "model": "X4",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 5992
+  },
+  {
+    "make": "BMW",
+    "model": "X2",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 24940
+  },
+  {
+    "make": "BMW",
+    "model": "X7",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 25884
+  },
+  {
+    "make": "BMW",
+    "model": "iX",
+    "year": 2022,
+    "make_id": 452,
+    "model_id": 29578
+  },
+  {
+    "make": "BMW",
+    "model": "X6",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 1714
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 1717
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 1719
+  },
+  {
+    "make": "BMW",
+    "model": "X1",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 2300
+  },
+  {
+    "make": "BMW",
+    "model": "X4",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 5992
+  },
+  {
+    "make": "BMW",
+    "model": "X2",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 24940
+  },
+  {
+    "make": "BMW",
+    "model": "X7",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 25884
+  },
+  {
+    "make": "BMW",
+    "model": "iX",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 29578
+  },
+  {
+    "make": "BMW",
+    "model": "XM",
+    "year": 2023,
+    "make_id": 452,
+    "model_id": 30516
+  },
+  {
+    "make": "BMW",
+    "model": "X6",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 1714
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 1717
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 1719
+  },
+  {
+    "make": "BMW",
+    "model": "X1",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 2300
+  },
+  {
+    "make": "BMW",
+    "model": "X4",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 5992
+  },
+  {
+    "make": "BMW",
+    "model": "X2",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 24940
+  },
+  {
+    "make": "BMW",
+    "model": "X7",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 25884
+  },
+  {
+    "make": "BMW",
+    "model": "iX",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 29578
+  },
+  {
+    "make": "BMW",
+    "model": "XM",
+    "year": 2024,
+    "make_id": 452,
+    "model_id": 30516
+  },
+  {
+    "make": "BMW",
+    "model": "X6",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 1714
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 1717
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 1719
+  },
+  {
+    "make": "BMW",
+    "model": "X1",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 2300
+  },
+  {
+    "make": "BMW",
+    "model": "X4",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 5992
+  },
+  {
+    "make": "BMW",
+    "model": "X2",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 24940
+  },
+  {
+    "make": "BMW",
+    "model": "X7",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 25884
+  },
+  {
+    "make": "BMW",
+    "model": "iX",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 29578
+  },
+  {
+    "make": "BMW",
+    "model": "XM",
+    "year": 2025,
+    "make_id": 452,
+    "model_id": 30516
+  },
+  {
+    "make": "BMW",
+    "model": "X6",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 1714
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 1717
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 1719
+  },
+  {
+    "make": "BMW",
+    "model": "X1",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 2300
+  },
+  {
+    "make": "BMW",
+    "model": "X2",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 24940
+  },
+  {
+    "make": "BMW",
+    "model": "X7",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 25884
+  },
+  {
+    "make": "BMW",
+    "model": "iX",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 29578
+  },
+  {
+    "make": "BMW",
+    "model": "XM",
+    "year": 2026,
+    "make_id": 452,
+    "model_id": 30516
+  }
+]
