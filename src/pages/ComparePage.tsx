@@ -1,19 +1,23 @@
-import { useParams, Link } from 'react-router-dom'
+import { useParams, Link, useNavigate } from 'react-router-dom'
 import { useCarData } from '../hooks/useCarData'
 import { useComparison } from '../hooks/useComparison'
+import { useSearch } from '../hooks/useSearch'
 import CompareHero from '../components/Compare/CompareHero'
 import TldrSection from '../components/Compare/TldrSection'
 import SpecSection from '../components/Compare/SpecSection'
 import RadarChart from '../components/Compare/RadarChart'
 import Skeleton from '../components/ui/Skeleton'
+import { Search, X } from 'lucide-react'
 import { SPEC_GROUPS } from '../data/comparison'
 
 export default function ComparePage() {
   const { slugs } = useParams<{ slugs: string }>()
   const { cars, loading } = useCarData()
 
+  const navigate = useNavigate()
   const [slugA, slugB] = (slugs || '').split('-vs-')
   const { carA, carB, tldr } = useComparison(slugA || '', slugB || '', cars)
+  const { query, setQuery, results } = useSearch(cars)
 
   if (loading) {
     return (
@@ -52,6 +56,110 @@ export default function ComparePage() {
         {/* Radar chart skeleton */}
         <div className="mt-6 flex justify-center">
           <Skeleton className="h-72 w-full max-w-md" />
+        </div>
+      </div>
+    )
+  }
+
+  // Single-car mode: first car found, second slug is empty — show picker
+  const isSingleCarMode = carA && !slugB
+
+  if (isSingleCarMode) {
+    return (
+      <div className="max-w-5xl mx-auto px-4 md:px-6 py-8 md:py-12 animate-fade-in">
+        {/* First car summary */}
+        <div className="text-center mb-10">
+          <p className="text-text-muted text-sm uppercase tracking-wider">Compare</p>
+          <h1 className="text-2xl md:text-3xl font-bold mt-1">
+            {carA.make} {carA.model}
+          </h1>
+          <p className="text-text-secondary mt-2">
+            {carA.year} · {carA.trim}
+          </p>
+          <div className="flex flex-wrap gap-2 justify-center mt-3">
+            {carA.performance.horsepower && (
+              <span className="px-3 py-1 rounded-full bg-surface border border-border text-sm text-text-secondary">
+                {carA.performance.horsepower} hp
+              </span>
+            )}
+            {carA.efficiency.combined_mpg && (
+              <span className="px-3 py-1 rounded-full bg-surface border border-border text-sm text-text-secondary">
+                {carA.efficiency.combined_mpg} mpg
+              </span>
+            )}
+            {carA.drivetrain.drive_type && (
+              <span className="px-3 py-1 rounded-full bg-surface border border-border text-sm text-text-secondary">
+                {carA.drivetrain.drive_type}
+              </span>
+            )}
+            <span className="px-3 py-1 rounded-full bg-surface border border-border text-sm text-text-secondary capitalize">
+              {carA.category}
+            </span>
+          </div>
+        </div>
+
+        {/* Pick second car section */}
+        <div className="max-w-xl mx-auto">
+          <h2 className="text-lg font-semibold text-text-primary text-center mb-4">
+            Pick a car to compare
+          </h2>
+          <div className="relative">
+            <div className="relative">
+              <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-text-muted" size={20} />
+              <input
+                type="text"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Search cars by make or model..."
+                className="w-full pl-12 pr-10 py-4 bg-surface border border-border rounded-xl text-text-primary placeholder:text-text-muted focus:outline-none focus:border-primary text-lg"
+                autoFocus
+              />
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => setQuery('')}
+                  className="absolute right-4 top-1/2 -translate-y-1/2 text-text-muted hover:text-text-secondary"
+                >
+                  <X size={18} />
+                </button>
+              )}
+            </div>
+
+            {results.length > 0 && query.length >= 2 && (
+              <div className="mt-2 bg-surface border border-border rounded-xl overflow-hidden shadow-lg">
+                {results.map((car) => (
+                  <button
+                    key={car.id}
+                    onClick={() => navigate(`/compare/${carA.slug}-vs-${car.slug}`)}
+                    className="w-full px-4 py-3 text-left hover:bg-surface-elevated transition-colors flex items-center gap-4"
+                  >
+                    <div className="w-12 h-12 rounded-lg bg-surface-elevated flex items-center justify-center overflow-hidden flex-shrink-0">
+                      {car.image ? (
+                        <img src={car.image} alt="" className="w-full h-full object-cover" />
+                      ) : (
+                        <span className="text-text-muted text-lg">🚗</span>
+                      )}
+                    </div>
+                    <div>
+                      <div className="font-medium text-text-primary">
+                        {car.make} {car.model}
+                      </div>
+                      <div className="text-sm text-text-muted">
+                        {car.year} · {car.trim}
+                        {car.performance.horsepower && ` · ${car.performance.horsepower} hp`}
+                      </div>
+                    </div>
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {query.length >= 2 && results.length === 0 && (
+            <p className="text-center text-text-muted mt-4">
+              No cars found for "{query}"
+            </p>
+          )}
         </div>
       </div>
     )
